@@ -4,29 +4,30 @@
 
 <img width="1920" height="790" alt="DIN 743 Shaft Calculation Tool Preview" src="https://github.com/user-attachments/assets/7488196d-f46b-404a-9ee5-adf83da8c83d" />
 
-![Free Edition](https://img.shields.io/badge/Free%20Starter%20Edition-%240%20(Web%20%2B%20Excel)-brightgreen.svg)
-![Pro Edition](https://img.shields.io/badge/Pro%20Suite-5--Alloy%20Cost%20Optimizer%20%2B%20Client%20Report-blue.svg)
+![Free Edition](https://img.shields.io/badge/Free%20Edition-%240%20Complete%20Decision%20Toolkit-brightgreen.svg)
+![Optional Pro](https://img.shields.io/badge/Optional%20Pro-Cost%20Optimizer%20%2B%20Auto%20Report-blue.svg)
 ![Engineering Standard](https://img.shields.io/badge/Standard-DIN%20743%20Fatigue%20Verification-orange.svg)
 ![Automation](https://img.shields.io/badge/Built--In%20Logic-22%20Material%20%26%20Valve%20Rules-teal.svg)
 ![License](https://img.shields.io/badge/License-Apache%202.0-lightgrey.svg)
 
-**Get audit-ready DIN 743 shaft sizing and fatigue verification results in minutes—without memorizing German engineering tables, building fragile spreadsheets from scratch, or buying expensive FEA software.**
+**Senior-level DIN 743 engineering judgment—turned into a plain, ready-to-use tool that anyone can run in minutes.**
 
-The **DIN 743 Shaft Calculation Tool** is a plug-and-play **mechanical shaft fatigue strength analysis tool** and **rotary/valve shaft sizing spreadsheet** built for engineers, CAD designers, and technical decision-makers who need fast, defensible answers they can trust in real design reviews and supplier evaluations.
+We believe practical industry knowledge should not stay locked inside dense German standards, fragile private spreadsheets, or expensive FEA licenses. The **DIN 743 Shaft Calculation Tool** translates real-world **mechanical shaft fatigue verification** and **valve stem sizing** into an approachable, zero-formula workflow for engineers, CAD designers, technical buyers, and small teams who need confident answers on the job.
 
-It automatically calculates **safety factors for combined bending, torsion, and axial loads**, applies **stress concentration factor ($K_t$)** and **notch sensitivity** corrections, and calibrates material endurance limits across **6 valve operating condition classifications**.
+It automatically calculates **safety factors for combined bending, torsion, and axial loads**, applies **stress concentration factor ($K_t$)** and **notch sensitivity** corrections, and calibrates material endurance limits across **22 built-in alloy and valve operating rules**.
 
-**Zero setup. Zero formula dragging. Instant PASS / FAIL clarity.**
+### One Goal, Two Ways to Work (Both on the Same Download Page)
 
-- **Start free in your browser** for quick single-shaft checks (no signup, no install).
-- **Download the Free Starter Excel Workbook (`$0`)** for offline batch fatigue checks powered by **22 pre-programmed material and valve operating rules**.
-- **Need to cut alloy BOM cost and submit a formal client report?** An optional **Pro Commercial Suite (`$29`)** is available on the same download page, adding a **5-Alloy Cost Optimizer (Minimum Safe Diameter)** and a **One-Click Executive Calculation Report**.
+You do **not** have to pay to make a complete, accurate engineering and commercial decision:
+
+- **Free Edition (`$0` — Complete Decision Capability):** Includes the full **22-rule DIN 743 automated Excel workbook** (plus the free browser calculator). You can verify shaft fatigue safety, test different alloys and diameters to avoid over-engineering, and print a clean calculation summary—completely free, with zero feature locks on the core calculation logic.
+- **Optional Pro Edition (`$29` — Extra Speed & Presentation Convenience):** Built on the exact same calculation engine for users who want to save even more time on busy deadlines. Adds a **5-Alloy Side-by-Side Cost Optimizer (auto-solving Minimum Safe Diameter)** and a **One-Click Executive PDF Report** with cover page, sign-off block, and auto-written English conclusions.
 
 > 🌐 **Try Instantly in Your Browser (Free, No Install):**
 > [**Launch the Free Online DIN 743 Shaft Sizing & Fatigue Calculator ->**](https://hyvoid.github.io/DIN-743-Shaft-Calculations/)
 >
-> 📥 **Download the Automated Excel Workbook (`.xlsx`) — Free Starter Edition (`$0`):**
-> [**Get the Free DIN 743 Shaft Fatigue & Valve Stem Excel Template ->**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=readme_hero&utm_campaign=din743_free_starter)
+> 📥 **Get the Automated Excel Workbook (`.xlsx`) — Choose Free (`$0`) or Optional Pro (`$29`) on One Page:**
+> [**Download the DIN 743 Shaft Fatigue & Valve Stem Excel Toolkit on Theseus Workshop ->**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=readme_hero&utm_campaign=din743_dual_choice)
 
 ---
 
@@ -40,44 +41,45 @@ Want to see the layout, built-in material rules, and structured calculation tabs
 
 ---
 
-## Who This DIN 743 Shaft Sizing & Fatigue Toolkit Is Built For
+## Who This DIN 743 Toolkit Is Built For
 
-You do not need a PhD in metallurgy or a `$10,000` simulation license to walk into a design review or supplier meeting with senior-level confidence. This **plug-and-play shaft verification workflow** is built for practical teams who need fast, reliable answers under tight deadlines:
+Our goal is to make specialized engineering and commercial judgment accessible to everyday practitioners—whether you are double-checking your first stepped shaft or auditing a supplier quote under a tight deadline:
 
-- **Junior Mechanical Engineers & CAD Designers:** Need a ready-to-use **shaft diameter sizing calculator** to verify stepped shafts, fillet radii, grooves, and keyways in SolidWorks, Inventor, or AutoCAD—turning days of deciphering DIN 743 Part 1-3 charts into a 5-minute check.
-- **Valve Engineers & Actuator Sizing Specialists:** Need a dedicated **valve stem torque and fatigue spreadsheet** pre-calibrated for **6 valve operating condition classifications** and corrosion-resistant alloys (**Martensitic Stainless Steel, Super Duplex, Nickel Alloys, Titanium Alloys, and AISI 4340**).
-- **Pump, Gearbox & Rotating Equipment Practitioners:** Need a repeatable **combined bending and torsion shaft calculation worksheet** to verify cyclic endurance limits, static yield margins, and overload risks without reinventing the math for every project.
-- **Technical Buyers, Cost Engineers & QA Reviewers:** Need an accessible **engineering and commercial decision sheet** to audit supplier drawings—catching under-designed shafts before field failure and spotting oversized alloy shafts before they inflate your BOM.
+- **Junior Mechanical Engineers & CAD Designers:** Need an approachable **shaft diameter sizing calculator** to verify stepped shafts, fillet radii, grooves, and keyways in SolidWorks, Inventor, or AutoCAD—turning days of deciphering DIN 743 Part 1-3 charts into a 5-minute check.
+- **Valve Practitioners & Actuator Sizing Specialists:** Need a dedicated **valve stem torque and fatigue spreadsheet** pre-calibrated for **6 valve operating condition classifications** and severe-service alloys (**Martensitic Stainless Steel, Super Duplex, Nickel Alloys, Titanium Alloys, and AISI 4340**).
+- **Pump, Gearbox & Rotating Equipment Teams:** Need a repeatable **combined bending and torsion shaft calculation worksheet** to verify cyclic endurance limits, static yield margins, and overload risks without reinventing the math for every project.
+- **Technical Buyers, Cost Engineers & QA Reviewers:** Need a transparent **engineering and commercial decision tool** to audit supplier drawings—catching under-designed parts before field failure and verifying whether an expensive alloy upgrade is actually necessary.
 
 ---
 
-## Common Shaft Sizing Pain Points vs. Automated Solutions
+## Common Shaft Sizing Challenges — And Two Ways to Solve Them
 
-| Real-World Sizing Pain Point | Why It Creates Career & Commercial Risk | How This DIN 743 Toolkit Solves It |
+Every core engineering and commercial check is fully supported in the **Free Edition (`$0`)**. Where repetitive comparison or external client formatting slows you down, the **Optional Pro Edition (`$29`)** automates the extra legwork:
+
+| Real-World Challenge | Complete Solution in Free Edition (`$0`) | Optional Convenience Upgrade in Pro (`$29`) |
 | :--- | :--- | :--- |
-| **Guessing Shaft Fatigue Safety Factors ($S_f$)** | Rough estimates lead to rejected design reviews, awkward client questions, or field fatigue cracks. | **Free & Pro:** Automatically computes **dynamic fatigue** and **static yield safety factors** against DIN 743 thresholds with clear **PASS / FAIL** flags. |
-| **Hard-to-Find Exotic Alloy Data** | Standard carbon steel textbook tables break down in corrosive or high-load valve/shaft applications. | **Free & Pro:** Built-in rules for **Martensitic SS, Super Duplex, Nickel Alloys, Titanium Alloys, and AISI 4340** across **4 tensile strength ($R_m$) brackets**. |
-| **Error-Prone Multi-Axial Load Math** | Combining bending moments, torsional shear, and axial forces by hand makes mistakes easy to miss. | **Free & Pro:** Integrated **von Mises equivalent stress engine** combining alternating and mean loads for **bending, torsion, and axial thrust**. |
-| **Overlooked Notch, Size & Surface Penalties** | Comparing raw nominal stress directly to catalog values overstates true capacity by 30% to 60%. | **Free & Pro:** Real-time **stress concentration ($K_t$)**, **notch factor ($K_f$)**, **size derating ($K_d$)**, and **5 surface states $\times$ 4 $R_m$ intervals** calibrated for **6 valve duty classes**. |
-| **Blind Over-Engineering (15%-35% BOM Waste)** | Checking one alloy at a time leads to oversized diameters or unnecessary upgrades to expensive exotic bar stock. | **Pro Suite:** **5-Alloy Side-by-Side Cost Optimizer** reverse-calculates the **Minimum Safe Diameter** for each alloy and highlights the lowest-cost compliant winner. |
-| **Blank-Page Report & English Writing Panic** | Having a number in Excel is not enough when your boss or overseas client wants a formal signed PDF submittal. | **Pro Suite:** **One-Click Executive Report Tab** with Cover Page, Revision Log, Sign-Off Block, and **auto-written formal English engineering conclusions**. |
+| **Verifying Fatigue & Static Safety Factors ($S_f$)** | **Fully Included:** Automated dynamic fatigue and static yield safety factors against DIN 743 thresholds with clear **PASS / FAIL** flags. | Same exact 22-rule DIN 743 calculation engine. |
+| **Exotic Alloy & Valve Duty Calibration** | **Fully Included:** Built-in rules for **Martensitic SS, Super Duplex, Nickel Alloys, Titanium, and AISI 4340** across **$5 \times 4$ surface/strength intervals** and **6 valve duty classes**. | Same exact material database and derating engine. |
+| **Multi-Axial Loads, Notches & Size Effects** | **Fully Included:** Combined bending, torsion, and axial von Mises stress with real-time **$K_t$**, **$K_f$**, and **$K_d$** corrections—zero formula dragging. | Same exact mechanical stress calculation core. |
+| **Avoiding Over-Engineering & BOM Waste (15%-35%)** | **Fully Solvable:** Switch alloy grades, diameters, or fillet radii on `INPUT` in seconds to test lower-cost safe designs yourself. | **Automated Side-by-Side:** Enter per-kg prices to compare **5 alloys simultaneously**, auto-solve **Minimum Safe Diameter**, and highlight the lowest-cost safe option in one view. |
+| **Sharing Findings With Your Boss or Client** | **Fully Solvable:** Includes a clean, structured `REPORT` tab ready to print or save as PDF for internal reviews and design records. | **One-Click Executive Package:** Adds a formal Cover Page, Revision Log, Reviewer Sign-Off Block, and **auto-written formal English engineering conclusions** ready for client handoff. |
 
 ---
 
-## Compare Editions: Free Web Calculator vs. Free Excel Starter (`$0`) vs. Pro Excel Suite (`$29`)
+## Choose Your Pace: Free Web App vs. Free Excel (`$0`) vs. Optional Pro (`$29`)
 
-Start completely free with the browser app or the `$0` Excel Starter Edition—and step up to **Pro** whenever you need multi-alloy BOM cost optimization and boss/client-ready submittals:
+Both Excel editions are hosted side by side on the **same product page**. Pick the Free Edition to handle your complete day-to-day verification and material decisions at `$0`, or freely choose the Pro Edition whenever you want one-click cost optimization and client-ready reporting:
 
-| Workflow Dimension | Free Online Web Calculator (`$0`) | Free Excel Starter Edition (`.xlsx`, `$0`) | Pro Excel Commercial Suite (`.xlsx`, `$29`) |
+| Workflow Dimension | Free Web Calculator (`$0`) | Free Excel Edition (`.xlsx`, `$0`) | Optional Pro Excel Edition (`.xlsx`, `$29`) |
 | :--- | :--- | :--- | :--- |
-| **Best For** | Instant single-shaft browser checks | **Daily fatigue verification & offline batch sizing** | **BOM cost-reduction pitches & formal client/QA submittals** |
-| **22 Built-In Alloy & Valve Rules** | Standard baseline steels | **Included** (Martensitic SS, Super Duplex, Nickel, Titanium, 4340) | **Included** (Full 22-rule engine) |
-| **5 Surface States $\times$ 4 $R_m$ Matrix** | Single-point surface input | **Included** (Automated cross-matching) | **Included** (Automated cross-matching) |
-| **6 Valve Operating Classifications** | General mechanical loading | **Included** (Pre-calibrated derating) | **Included** (Pre-calibrated derating) |
-| **Zero-Formula-Dragging Batch Input** | Single session (resets on refresh) | **Included** (Paste-and-go offline rows) | **Included** (Paste-and-go offline rows) |
-| **5-Alloy Cost Optimizer & Min Safe Diameter** | Not included | Not included | **Included** (Input cost/kg -> highlights lowest-cost safe alloy) |
-| **One-Click Executive Calculation Report** | Not included | Basic summary printout | **Included** (Cover Page, Revision Log, Sign-Off & Auto-Written English Conclusions) |
-| **Price** | **Free (`$0`)** | **Free (`$0`)** | **`$29` One-Time (30-Day Guarantee)** |
+| **Core Role** | Quick single-shaft browser check | **Complete engineering & commercial decision toolkit** | **Same core + automated cost optimization & executive reporting** |
+| **22 Built-In Alloy & Valve Rules** | Baseline steels | **Included (Full Library)** | **Included (Full Library)** |
+| **$5$ Surface States $\times$ $4$ $R_m$ Matrix** | Single-point input | **Included (Automated)** | **Included (Automated)** |
+| **6 Valve Operating Classifications** | General loading | **Included (Pre-Calibrated)** | **Included (Pre-Calibrated)** |
+| **Zero-Formula-Dragging Batch Input** | Single session | **Included (Offline Batch Rows)** | **Included (Offline Batch Rows)** |
+| **Multi-Alloy Cost Evaluation** | Test one material at a time | **Test & compare alloys sequentially in seconds** | **Automated 5-Alloy Side-by-Side Cost Optimizer + Min Safe Diameter Solver** |
+| **Calculation Report Output** | On-screen summary | **Clean printable `REPORT` summary tab** | **Executive PDF Report (Cover Page, Revision Log, Sign-Off & Auto-Written English Conclusions)** |
+| **Price** | **Free (`$0`)** | **Free (`$0` — No Catch)** | **`$29` One-Time (Optional Convenience, 30-Day Guarantee)** |
 
 ---
 
@@ -94,33 +96,33 @@ Select your shaft or valve stem alloy and machining state. The engine automatica
 ### Step 3: Apply Combined Loads & Service Severity
 Enter your operating **bending moment**, **torsional torque**, and **axial thrust**, then select the operating severity to get immediate **PASS / FAIL** feedback against DIN 743 criteria.
 
-### Step 4: Move Your Workflow to Excel — Free Starter (`$0`) or Pro Suite (`$29`)
-Ready to save your calculations, run offline batch checks across severe-service alloys, or present a cost-optimized calculation package? Grab the Excel workbook from our official product page:
+### Step 4: Download the Excel Workbook — Pick Free (`$0`) or Optional Pro (`$29`)
+Move to Microsoft Excel for offline batch checks, full alloy coverage, and structured records. Both versions live on the exact same page so you can choose what fits your workflow today:
 
 <img width="1920" height="790" alt="Automated DIN 743 Excel Dashboard Preview" src="https://github.com/user-attachments/assets/9ffa110b-aa4a-4650-bfe3-ddd5105abfec" />
 
-- **Free Starter Edition (`$0`):** Gives you the complete **22-rule DIN 743 automated engine** covering **Martensitic Stainless Steel, Super Duplex, Nickel Alloys, Titanium Alloys, and AISI 4340** across **5 surface finish states $\times$ 4 $R_m$ brackets** and **6 valve operating classifications**. Paste your dimensional and load rows—zero formula dragging, instant PASS/FAIL engineering verification.
-- **Pro Commercial Suite (`$29`):** Adds the **5-Alloy Side-by-Side Cost Optimizer** (auto reverse-solving the Minimum Safe Diameter per alloy using your per-kg material pricing) and the **One-Click Executive Calculation Report Tab** (Cover Page, Revision Log, Sign-Off Block, and dynamic `IF`-driven formal English conclusion sentences ready for PDF export).
+- **Start With the Free Edition (`$0`):** Everything you need to complete real-world DIN 743 shaft and valve stem decisions—all **22 built-in rules** across **Martensitic Stainless Steel, Super Duplex, Nickel Alloys, Titanium Alloys, and AISI 4340**, **$5$ surface states $\times$ $4$ $R_m$ brackets**, **6 valve duty classes**, zero formula dragging, and a clean printable `REPORT` tab.
+- **Or Pick the Optional Pro Edition (`$29`):** Built for convenience when you want Excel to handle the comparison and presentation work automatically—adding the **5-Alloy Side-by-Side Cost Optimizer** (input cost/kg to auto-solve Minimum Safe Diameter and highlight the lowest-cost safe choice) and the **Executive Report Tab** (Cover Page, Revision Log, Sign-Off Block, and auto-generated formal English conclusions).
 
 <img width="1920" height="790" alt="22 Pre-Programmed Material and Valve Rules Preview" src="https://github.com/user-attachments/assets/b30e51ae-fade-4f83-8869-7de538238ee4" />
 
-- 📥 [**Download the Free Starter Excel Edition (`$0`) ->**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=readme_step4_free&utm_campaign=din743_free_starter)
-- 🚀 [**Need 5-Alloy Cost Optimization & Client-Ready English Reports? Select the Pro Suite (`$29`) on the Same Page ->**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=readme_step4_pro&utm_campaign=din743_pro_suite)
+- 📥 [**Download the Complete Free Excel Edition (`$0`) ->**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=readme_step4_free&utm_campaign=din743_dual_choice)
+- ✨ [**Or Select the Optional Pro Edition (`$29`) for Automated Cost Optimization & Client Reports ->**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=readme_step4_pro&utm_campaign=din743_pro_convenience)
 
 ---
 
-## The Commercial Logic: Solving Both Safety Risk and Margin Leakage
+## The Engineering & Commercial Logic: Two Blind Spots Every Team Faces
 
-On paper, shaft calculation looks like pure mechanics. On the job, **DIN 743 verification protects both your technical credibility and your project profit**. Most costly design mistakes fall into two distinct blind spots—here is how our Free and Pro editions tackle each one:
+On paper, shaft calculation looks like pure mechanics. On the job, **DIN 743 verification is practical risk and cost control**. Most costly sizing mistakes fall into two blind spots—and **you can solve both starting right away with the Free Edition (`$0`), or automate the heavy lifting with Pro (`$29`)**:
 
-### Blind Spot 1: The "Nominal Stress" Trap — *Solved in the Free Starter Edition (`$0`)*
+### Blind Spot 1: The "Nominal Stress" Trap (Field Fracture & Audit Risk)
 A common shortcut is comparing raw **nominal stress** directly against a material catalog's fatigue or yield limit.
 - **The Engineering Reality:** Keyways, shoulder steps, larger shaft diameters, machined surface roughness, and harsh valve duty cycles routinely cut a component's actual fatigue capacity by **30% to 60%**.
 - **The Business Impact:** A shaft that looks "safe" on a simplified check can fracture in service after a few thousand cycles—triggering unplanned downtime, warranty claims, and failed QA audits.
 
 #### Quick Example: Raw Nominal Check vs. Automated DIN 743 Check
-- **Naive Nominal Check:** Nominal bending stress of `$185\text{ MPa}$` vs. catalog material fatigue limit of `$210\text{ MPa}$` $\rightarrow$ looks like **PASS**.
-- **Automated DIN 743 Check (Free & Pro):** After applying notch sensitivity, size derating, **5-state surface roughness**, and **6-class valve service factors**, the actual allowable endurance limit drops to `$168\text{ MPa}$`.
+- **Naive Nominal Check:** Nominal bending stress of $185\text{ MPa}$ vs. catalog material fatigue limit of $210\text{ MPa}$ $\rightarrow$ looks like **PASS**.
+- **Automated DIN 743 Check (Included in Both Free & Pro):** After applying notch sensitivity, size derating, **5-state surface roughness**, and **6-class valve service factors**, the actual allowable endurance limit drops to $168\text{ MPa}$.
 
 ```text
 Naive Check:
@@ -130,32 +132,36 @@ DIN 743 Corrected Check:
 185 MPa > 168 MPa  ->  FAIL (Catch & Fix Before Manufacturing)
 ```
 
-### Blind Spot 2: Blind Over-Engineering & Report Friction — *Solved Automatically in the Pro Suite (`$29`)*
-Once a design passes basic strength checks, two workplace bottlenecks still cost engineers margin and hours:
+### Blind Spot 2: Blind Over-Engineering & Report Friction (15%-35% BOM Waste)
+When teams are unsure how different alloys behave across tensile brackets, they add arbitrary "fear margins"—oversizing the shaft diameter (increasing bar stock weight by over 40%) or jumping prematurely from **17-4PH / AISI 4340** to ultra-expensive **Inconel 718 or Titanium**. And once the numbers are verified, turning spreadsheet cells into a clear summary for a manager or client still takes time.
 
-1. **15% to 35% BOM Overspending:** When teams are unsure how different alloys perform across tensile brackets, they add arbitrary "fear margins"—oversizing the shaft diameter (increasing bar stock weight by over 40%) or jumping prematurely from **17-4PH / AISI 4340** to ultra-expensive **Inconel 718 or Titanium**.
-   - **How Pro Solves It:** Enter per-kg prices for up to **5 candidate alloys** side by side. The **Cost Optimizer** automatically reverse-solves the **Minimum Safe Diameter** for every alloy and highlights the single **safe, lowest per-shaft cost optimal choice**—giving you concrete numbers to tell your manager or procurement team: *"We met DIN 743 safety criteria and cut per-stem material cost by 22%."*
-2. **Blank-Page Report Stress:** Having a calculated safety factor in a spreadsheet cell does not automatically turn into a professional document you can email to a manager or overseas client.
-   - **How Pro Solves It:** The **Executive Report Tab** generates a print-to-PDF package complete with Cover Page, Revision Log, Reviewer Sign-Off Block, and **auto-written formal English engineering conclusions** (for example, when `$S_f = 1.38 < 1.50$`, it automatically outputs: *"FAIL: Current design does not meet target safety factor. Recommended action: increase fillet radius or upgrade material grade before manufacturing release."*).
+**Two Ways to Solve This Blind Spot—Your Choice:**
+
+1. **With the Free Edition (`$0`) — Full Control at Zero Cost:**
+   All 22 alloy rules are unlocked. Simply test candidate alloys, diameters, and fillet radii sequentially on `INPUT` to verify the smallest safe, cost-effective design yourself, and export the clean `REPORT` tab for your records.
+2. **With the Optional Pro Edition (`$29`) — One-Click Automation & Polish:**
+   - **5-Alloy Cost Optimizer:** Enter per-kg prices once and let Excel reverse-solve the **Minimum Safe Diameter** across 5 alloys side by side, automatically highlighting the lowest-cost compliant winner so you can walk into a meeting and prove exact material savings (e.g., *"verified to DIN 743 while cutting per-stem material cost by 22%"*).
+   - **Executive Report Tab:** Automatically formats a Cover Page, Revision Log, Reviewer Sign-Off Block, and dynamic `IF`-driven formal English conclusion sentences (e.g., when $S_f = 1.38 < 1.50$, it outputs: *"FAIL: Current design does not meet target safety factor. Recommended action: increase fillet radius or upgrade material grade before manufacturing release."*).
 
 ---
 
-## About Theseus Workshop — Plug-and-Play Decision Toolkits
+## About Theseus Workshop — Making Professional Expertise Usable for Everyone
 
 This DIN 743 toolkit is created by **Theseus Workshop**.
 
-We design lightweight, ready-to-use Excel templates and decision calculators for real-world engineering, construction, and industrial business workflows—built specifically for practitioners who want **senior-level structure, fast results, and zero software bloat** without spending weeks building models from scratch.
+Our mission is simple: **take specialized industry frameworks and senior-level decision logic, and turn them into clean, approachable Excel tools that anyone can use right away.**
 
-> **Our Core Design Principle:** Put the right industry rules, validations, and decision outputs in one clean workspace—so you can make high-stakes technical and commercial calls with confidence in minutes.
+- Our **Free Editions** are designed to be genuinely complete—never crippled teasers—so everyday practitioners can solve real engineering and commercial problems immediately.
+- Our **Optional Pro Editions & Companion Toolkits** exist for teams who want extra automation, multi-option cost optimization, and ready-to-send client reporting—helping you save hours while supporting the ongoing release of more free community tools.
 
-- 📥 **Start Free (`$0`) or Upgrade to Pro (`$29`):** [**Get the DIN 743 Shaft & Valve Excel Toolkit on Theseus Workshop**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=readme_about&utm_campaign=din743_dual_tier)
-- 🧰 **Explore More Business & Engineering Decision Toolkits:** Browse our complete library of plug-and-play spreadsheets for **cost estimating, project control, BOQ takeoffs, and industrial TCO analysis** at [**TheseusWorkshop.com**](https://www.theseusworkshop.com?utm_source=github&utm_medium=readme_about_store&utm_campaign=store_discovery).
+- 📥 **Get This Toolkit — Free (`$0`) or Optional Pro (`$29`):** [**Visit the DIN 743 Product Page on Theseus Workshop**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=readme_about&utm_campaign=din743_dual_choice)
+- 🧰 **Explore More Decision Toolkits:** Browse our library of plug-and-play spreadsheets for **cost estimating, project control, BOQ takeoffs, and industrial TCO analysis** at [**TheseusWorkshop.com**](https://www.theseusworkshop.com?utm_source=github&utm_medium=readme_about_store&utm_campaign=store_discovery).
 
 ---
 
 ## Explore Other Decision Toolkits in This Series
 
-Looking for the same paste-and-go structure across other commercial and engineering workflows? Check out our companion repositories:
+Looking for the same approachable, paste-and-go structure across other commercial and engineering workflows? Check out our companion repositories:
 
 - **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — *What will this construction scope cost under current assumptions?* Standardize tender estimating and turn completed estimates into reusable cost libraries.
 - **[aia-construction-cost-tracker-excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — *How do estimates and tracked costs compare through delivery?* Track estimated vs. actual costs using AIA-standard structures.
@@ -178,7 +184,7 @@ We actively improve this toolkit based on real-world DIN 743 shaft sizing, combi
 - **Report a technical bug:** [Submit an issue via the DIN-743-Shaft-Calculations bug report form](https://github.com/HyVoid/DIN-743-Shaft-Calculations/issues/new?template=bug-report.yml)
 - **Release notes & updates:** [Follow maintenance and improvement logs](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
-> **Privacy & Reproducibility Note:** Please do not post confidential customer drawings, proprietary CAD files, supplier reports, or unpublished product specs in public threads. Share simplified geometry and synthetic load values with the smallest reproducible example (worksheet name, input cell, expected vs. actual result), and specify whether the issue occurred in the browser app, Google Sheets preview, Free Starter workbook, or Pro Suite workbook. Public discussions do not constitute a formal stamped engineering design review.
+> **Privacy & Reproducibility Note:** Please do not post confidential customer drawings, proprietary CAD files, supplier reports, or unpublished product specs in public threads. Share simplified geometry and synthetic load values with the smallest reproducible example (worksheet name, input cell, expected vs. actual result), and specify whether the issue occurred in the browser app, Google Sheets preview, Free Edition workbook, or Pro Edition workbook. Public discussions do not constitute a formal stamped engineering design review.
 
 ---
 
@@ -198,14 +204,14 @@ We actively improve this toolkit based on real-world DIN 743 shaft sizing, combi
 | `REFERENCE` | Free & Pro | Protected material database and DIN 743 lookup parameters |
 | `CALCULATION` | Free & Pro | Protected calculation engine (prevents accidental formula overwrite) |
 | `RESULTS` | Free & Pro | Safety factor dashboard and automated PASS / FAIL evaluation |
-| `REPORT` | Free | Standardized basic calculation summary output |
-| `COST OPTIMIZER` | **Pro Only** | 5-alloy side-by-side comparison, Minimum Safe Diameter solver & lowest-cost highlight |
-| `EXECUTIVE REPORT` | **Pro Only** | Client-ready PDF package with Cover Page, Revision Log, Sign-Off & auto-written English conclusions |
+| `REPORT` | Free | Clean, standardized printable calculation summary output |
+| `COST OPTIMIZER` | **Optional Pro** | Automated 5-alloy side-by-side comparison, Minimum Safe Diameter solver & lowest-cost highlight |
+| `EXECUTIVE REPORT` | **Optional Pro** | Client-ready PDF package with Cover Page, Revision Log, Sign-Off & auto-written English conclusions |
 
 #### Clean One-Way Data Flow
 
 ```text
-GUIDE -> INPUT -> REFERENCE -> CALCULATION -> RESULTS -> REPORT / COST OPTIMIZER & EXECUTIVE REPORT (Pro)
+GUIDE -> INPUT -> REFERENCE -> CALCULATION -> RESULTS -> REPORT (Free) / COST OPTIMIZER & EXECUTIVE REPORT (Pro)
 ```
 
 - Input validation runs directly on `INPUT`.
@@ -216,12 +222,12 @@ GUIDE -> INPUT -> REFERENCE -> CALCULATION -> RESULTS -> REPORT / COST OPTIMIZER
 ### Three Traps That Catch Even Experienced Mechanical Engineers
 
 #### Trap 1: Comparing Nominal Stress Directly to Material Fatigue Limits
-- **Faulty Decision:** `$185\text{ MPa} < 210\text{ MPa} \rightarrow \text{PASS}$`
+- **Faulty Decision:** $185\text{ MPa} < 210\text{ MPa} \rightarrow \text{PASS}$
 - **Why It Fails:** Catalog endurance limits must be corrected for size ($K_d$), surface ($K_F$), and notch effects ($\beta$):
 
 $$\sigma_{WK} = \frac{\sigma_W \cdot K_d \cdot K_F}{\beta}$$
 
-- **Corrected Outcome:** Corrected component endurance limit drops to `$168\text{ MPa}$`. Since `$185\text{ MPa} > 168\text{ MPa}$`, the true result is **FAIL**.
+- **Corrected Outcome:** Corrected component endurance limit drops to $168\text{ MPa}$. Since $185\text{ MPa} > 168\text{ MPa}$, the true result is **FAIL**.
 
 <details>
 <summary>Excel Formula Reference</summary>
@@ -273,12 +279,12 @@ $$S = \frac{S_b \cdot S_t}{\sqrt{S_b^2 + S_t^2}}$$
 | Parameter | Value |
 | :--- | ---: |
 | Material | 17-4PH |
-| Shaft Diameter ($d$) | `$40\text{ mm}$` |
-| Fillet Radius ($r$) | `$2\text{ mm}$` |
-| Bending Moment ($M_b$) | `$450,000\text{ N}\cdot\text{mm}$` |
-| Torque ($T$) | `$180,000\text{ N}\cdot\text{mm}$` |
-| Service Factor ($K_A$) | `$1.25$` |
-| Required Safety Factor ($S_{\min}$) | `$1.50$` |
+| Shaft Diameter ($d$) | $40\text{ mm}$ |
+| Fillet Radius ($r$) | $2\text{ mm}$ |
+| Bending Moment ($M_b$) | $450,000\text{ N}\cdot\text{mm}$ |
+| Torque ($T$) | $180,000\text{ N}\cdot\text{mm}$ |
+| Service Factor ($K_A$) | $1.25$ |
+| Required Safety Factor ($S_{\min}$) | $1.50$ |
 
 **Intermediate Section & Nominal Stress Calculations:**
 
@@ -288,9 +294,9 @@ $$\sigma_b = \frac{M_b \cdot K_A}{W_b}, \quad \tau_t = \frac{T \cdot K_A}{W_p}$$
 
 After applying notch sensitivity, geometry corrections, size effects, and surface influence factors:
 
-- **Calculated Combined Safety Factor:** `$S = 1.38$`
-- **Requirement:** `$S \ge 1.50$`
-- **Result:** **FAIL** (`$1.38 < 1.50$`)
+- **Calculated Combined Safety Factor:** $S = 1.38$
+- **Requirement:** $S \ge 1.50$
+- **Result:** **FAIL** ($1.38 < 1.50$)
 - **Actionable Recommendation:** Increase shaft diameter, enlarge fillet radius, reduce applied loads, or re-evaluate material grade before releasing to manufacturing.
 
 ---
@@ -363,12 +369,12 @@ Evaluates final combined bending + torsion fatigue acceptability.
 | :--- | :--- | :--- |
 | Project Name | Required | Prevents incomplete report generation |
 | Material ID | Must exist in library | Rejects invalid material entry |
-| Diameter ($d$) | `$> 0$` | Validation warning |
-| Fillet Radius ($r$) | `$0 < r < d$` | Validation warning |
-| Bending Moment ($M_b$) | `$\ge 0$` | Rejects negative input |
-| Torque ($T$) | `$\ge 0$` | Rejects negative input |
-| Service Factor ($K_A$) | `$1.00 - 3.00$` | Prevents out-of-range entry |
-| Minimum Safety Factor | `$1.20 - 5.00$` | Prevents out-of-range entry |
+| Diameter ($d$) | $> 0$ | Validation warning |
+| Fillet Radius ($r$) | $0 < r < d$ | Validation warning |
+| Bending Moment ($M_b$) | $\ge 0$ | Rejects negative input |
+| Torque ($T$) | $\ge 0$ | Rejects negative input |
+| Service Factor ($K_A$) | $1.00 - 3.00$ | Prevents out-of-range entry |
+| Minimum Safety Factor | $1.20 - 5.00$ | Prevents out-of-range entry |
 | Reference Data | Admin controlled | Hidden and protected |
 | Calculation Engine | Read-only | Prevents accidental formula overwrite |
 
