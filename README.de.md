@@ -2,122 +2,125 @@
 
 # DIN 743 Wellenberechnungstool: Kostenloser Online-Rechner zur Wellenauslegung & automatisierte Excel-Vorlage für den Dauerfestigkeitsnachweis
 
-<img width="1920" height="790" alt="DIN 743 Shaft Calculation Tool Preview" src="https://github.com/user-attachments/assets/7488196d-f46b-404a-9ee5-adf83da8c83d" />
+<img width="1920" height="790" alt="Vorschau des DIN 743 Wellenberechnungstools" src="https://github.com/user-attachments/assets/7488196d-f46b-404a-9ee5-adf83da8c83d" />
 
-![Price](https://img.shields.io/badge/Excel%20Template-Free%20%2F%20Pay%20What%20You%20Want-brightgreen.svg)
-![Platform](https://img.shields.io/badge/Platform-Web%20Calculator%20%2B%20Excel%20(.xlsx)-blue.svg)
-![Engineering Standard](https://img.shields.io/badge/Standard-DIN%20743%20Fatigue%20Verification-orange.svg)
-![Automation](https://img.shields.io/badge/Built--In%20Logic-22%20Material%20%26%20Valve%20Rules-teal.svg)
-![License](https://img.shields.io/badge/License-Apache%202.0-lightgrey.svg)
+![Kostenlose Edition](https://img.shields.io/badge/Free%20Starter%20Edition-%240%20(Web%20%2B%20Excel)-brightgreen.svg)
+![Pro Edition](https://img.shields.io/badge/Pro%20Suite-5--Alloy%20Cost%20Optimizer%20%2B%20Client%20Report-blue.svg)
+![Engineering-Norm](https://img.shields.io/badge/Standard-DIN%20743%20Fatigue%20Verification-orange.svg)
+![Automatisierung](https://img.shields.io/badge/Built--In%20Logic-22%20Material%20%26%20Valve%20Rules-teal.svg)
+![Lizenz](https://img.shields.io/badge/License-Apache%202.0-lightgrey.svg)
 
-**In wenigen Minuten zu prüfungsfertigen Ergebnissen für Wellenauslegung und Dauerfestigkeitsnachweis nach DIN 743 – ohne deutsche Ingenieurtabellen auswendig zu lernen, ohne zerbrechliche Tabellen von Grund auf aufzubauen und ohne teure FEA-Software zu kaufen.**
+**Erhalten Sie prüfungsreife Ergebnisse zur Wellenauslegung und zum Dauerfestigkeitsnachweis nach DIN 743 in Minuten—ohne deutsche Ingenieurtabellen auswendig zu lernen, fragile Tabellen von Grund auf zu bauen oder teure FEA-Software zu kaufen.**
 
-Das **DIN 743 Wellenberechnungstool** ist ein sofort einsatzbereites **Analysewerkzeug für die Dauerfestigkeit mechanischer Wellen** und eine **Auslegungstabelle für rotierende Wellen und Ventilspindeln**, entwickelt für Ingenieure, CAD-Konstrukteure und technische Entscheidungsträger, die schnelle, belastbare Antworten benötigen, denen sie in echten Design-Reviews und Lieferantenbewertungen vertrauen können.
+Das **DIN 743 Wellenberechnungstool** ist ein **Plug-and-Play-Werkzeug zur Analyse der Dauerfestigkeit mechanischer Wellen** und eine **Tabelle zur Auslegung rotierender Wellen/Ventilwellen**, entwickelt für Ingenieure, CAD-Konstrukteure und technische Entscheidungsträger, die schnelle, belastbare Antworten brauchen, denen sie in echten Konstruktionsbesprechungen und Lieferantenbewertungen vertrauen können.
 
-Es berechnet automatisch **Sicherheitsfaktoren für kombinierte Biegung, Torsion und Axiallasten**, wendet Korrekturen für den **Spannungskonzentrationsfaktor ($K_t$)** und die **Kerbsensitivität** an und kalibriert die Materialdauerfestigkeitsgrenzen über **6 Klassifikationen der Ventilbetriebszustände**.
+Es berechnet automatisch **Sicherheitsfaktoren für kombinierte Biege-, Torsions- und Axiallasten**, wendet Korrekturen für den **Spannungsspitzenfaktor ($K_t$)** und die **Kerbempfindlichkeit** an und kalibriert die materialabhängigen Dauerfestigkeitsgrenzen über **6 Betriebszustandsklassen von Ventilen**.
 
-**Kein Setup. Kein Formelziehen. Sofort technische und kaufmännische Klarheit mit PASS/FAIL.**
+**Null Einrichtung. Null Formel-Ziehen. Sofortige Klarheit: BESTANDEN / NICHT BESTANDEN.**
 
-- Starten Sie sofort mit dem **kostenlosen Browser-Rechner** für schnelle Einzelwellenprüfungen (keine Registrierung erforderlich).
-- Holen Sie sich die **komplett freigeschaltete automatisierte Excel-Arbeitsmappe (`.xlsx`) kostenlos (Zahl nach Wunsch – `$0+`)** und nutzen Sie **22 vorprogrammierte Material- und Oberflächen-Zuordnungsregeln** – fügen Sie einfach Ihre Wellenabmessungen und Lastdaten ein und erhalten Sie sofort Batch-Entscheidungen nach PASS/FAIL.
+- **Kostenlos im Browser starten** für schnelle Prüfungen einer einzelnen Welle (keine Anmeldung, keine Installation).
+- **Laden Sie das kostenlose Excel-Starter-Arbeitsbuch (`$0`)** für Offline-Dauerfestigkeitsprüfungen herunter, unterstützt durch **22 vorprogrammierte Material- und Ventilregeln**.
+- **Müssen Sie die BOM-Kosten von Legierungen senken und einen formellen Kundenbericht einreichen?** Eine optionale **Pro Commercial Suite (`$29`)** ist auf derselben Download-Seite verfügbar und ergänzt einen **Kostenoptimierer für 5 Legierungen (minimaler sicherer Durchmesser)** sowie einen **Berechnungsbericht für die Geschäftsführung mit einem Klick**.
 
 > 🌐 **Sofort im Browser ausprobieren (kostenlos, keine Installation):**
-> [**Kostenlosen Online-DIN 743 Wellenauslegungs- und Dauerfestigkeitsrechner starten →**](https://hyvoid.github.io/DIN-743-Shaft-Calculations/)
+> [**Starten Sie den kostenlosen Online-DIN-743-Rechner zur Wellenauslegung und Dauerfestigkeit ->**](https://hyvoid.github.io/DIN-743-Shaft-Calculations/)
 >
-> 📥 **Die komplette automatisierte Excel-Arbeitsmappe (`.xlsx`) holen – Kostenlos / Zahl nach Wunsch (`$0+`):**
-> [**Fertig einsatzbereite DIN 743 Excel-Vorlage für Wellendauerfestigkeit & Ventilspindeln herunterladen →**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=din-743-shaft-strength)
+> 📥 **Laden Sie das automatisierte Excel-Arbeitsbuch (`.xlsx`) — Kostenlose Starter-Edition (`$0`):**
+> [**Holen Sie sich die kostenlose DIN-743-Excel-Vorlage für Wellen- und Ventilschaft-Dauerfestigkeit ->**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=readme_hero&utm_campaign=din743_free_starter)
 
 ---
 
-## Live-Vorschau der Tabellenkalkulation (Sehen Sie vor dem Herunterladen, was Sie erhalten)
+## Live-Tabellenansicht (vor dem Download prüfen)
 
-Möchten Sie das Layout, die integrierten Materialregeln und die prüfungsfertigen Berichtstabs prüfen, bevor Sie Ihre kostenlose Kopie abholen? Erkunden Sie die Struktur der Arbeitsmappe direkt in Google Sheets:
+Möchten Sie das Layout, die integrierten Materialregeln und die strukturierten Berechnungsregister sehen, bevor Sie Ihre Kopie holen? Erkunden Sie die schreibgeschützte Vorschau direkt in Google Sheets:
 
-👉 [**Live-Vorschau der Tabellenkalkulation in Google Sheets öffnen**](https://docs.google.com/spreadsheets/d/1hkUnfBzuRpEWYokyyuTbXEXIKju9FyKF/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
+👉 [**Live-Tabellenansicht in Google Sheets öffnen**](https://docs.google.com/spreadsheets/d/1hkUnfBzuRpEWYokyyuTbXEXIKju9FyKF/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
 
-> **Hinweis zur Kompatibilität:** Die Google Sheets-Vorschau zeigt gelegentlich `#NAME?`-Warnungen aufgrund von Unterschieden zwischen der Formelsyntax von Google Sheets und Microsoft Excel an. Dies betrifft nur die Online-Vorschau – die herunterladbare `.xlsx`-Arbeitsmappe läuft mit voller Automatisierung einwandfrei in Microsoft Excel.
-
----
-
-## Für wen dieses Toolkit für DIN 743 Wellenauslegung & Dauerfestigkeit entwickelt wurde
-
-Sie brauchen keinen Doktortitel in Metallurgie oder eine `$10,000`-Simulationslizenz, um mit Konfidenz auf Senior-Level in ein Design-Review oder ein Lieferantengespräch zu gehen. Dieser **sofort einsatzbereite Workflow für Wellennachweise** wurde für praktisch arbeitende Teams entwickelt, die unter engen Fristen schnelle, zuverlässige Antworten brauchen:
-
-- **Nachwuchs-Ingenieure (Maschinenbau) & CAD-Konstrukteure:** Benötigen einen einsatzbereiten **Rechner zur Wellendurchmesser-Auslegung**, um abgesetzte Wellen, Rundungen, Nuten und Keilnuten in SolidWorks, Inventor oder AutoCAD zu prüfen – und die Entschlüsselung der Diagramme aus DIN 743 Teil 1–3 von tagelanger Arbeit auf eine 5-Minuten-Prüfung zu verkürzen.
-- **Ventilingenieure & Stellantriebsauslegungsspezialisten:** Benötigen eine dedizierte **Tabellenkalkulation für Ventilspindel-Drehmoment und Dauerfestigkeit**, vorkalibriert für **6 Klassifikationen der Ventilbetriebszustände** und korrosionsbeständige Legierungen (**martensitischer rostfreier Stahl, Super Duplex, Nickellegierungen, Titanlegierungen und AISI 4340**).
-- **Praktiker für Pumpen, Getriebe & rotierende Anlagen:** Benötigen ein wiederholbares **Arbeitsblatt für kombinierte Biege- und Torsionswellenberechnung**, um zyklische Dauerfestigkeitsgrenzen, statische Streckgrenzen-Reserven und Überlastungsrisiken zu prüfen, ohne die Mathematik für jedes Projekt neu zu erfinden.
-- **Technische Einkäufer, Kosteningenieure & QA-Prüfer:** Benötigen ein leicht zugängliches **Entscheidungsblatt für Technik & Kommerz**, um Lieferantenzeichnungen zu prüfen – unterdimensionierte Wellen zu erkennen, bevor sie im Feld versagen, und unnötig überdimensionierte Legierungswellen zu entdecken, bevor sie Ihre Stückliste (BOM) aufblähen.
+> **Hinweis zur Kompatibilität:** Die Google-Sheets-Vorschau kann aufgrund von Unterschieden bei der Formelkompatibilität zwischen Google Sheets und Microsoft Excel gelegentlich `#NAME?`-Warnungen anzeigen. Dies betrifft nur die Online-Vorschau—die herunterladbaren `.xlsx`-Arbeitsbücher laufen mit vollständiger nativer Automatisierung in **Microsoft Excel Desktop** einwandfrei.
 
 ---
 
-## Häufige Probleme bei der Wellenauslegung vs. sofortige automatisierte Lösungen
+## Für wen dieses DIN-743-Werkzeug zur Wellenauslegung und Dauerfestigkeit entwickelt wurde
 
-| Reales Auslegungsproblem | Warum es Karriere- und kommerzielle Risiken birgt | Wie dieses DIN 743 Toolkit es sofort löst |
+Sie brauchen keinen Doktortitel in Metallurgie und keine Simulationslizenz über `$10,000`, um mit der Sicherheit eines erfahrenen Ingenieurs in eine Konstruktionsbesprechung oder ein Lieferantengespräch zu gehen. Dieser **Plug-and-Play-Workflow zur Wellenprüfung** wurde für pragmatische Teams entwickelt, die unter engen Fristen schnelle, zuverlässige Antworten brauchen:
+
+- **Junior-Mechanikingenieure und CAD-Konstrukteure:** Brauchen einen **sofort einsetzbaren Rechner zur Wellendurchmesser-Auslegung**, um gestufte Wellen, Radiusübergänge, Nuten und Passfedernuten in SolidWorks, Inventor oder AutoCAD zu prüfen—und verwandeln so Tage des Entzifferns der DIN-743-Diagramme Teile 1-3 in eine 5-Minuten-Prüfung.
+- **Ventilingenieure und Spezialisten für die Auslegung von Stellantrieben:** Brauchen eine **dedizierte Tabelle für Ventilschaft-Torsionsmoment und Dauerfestigkeit**, vorkalibriert für **6 Betriebszustandsklassen von Ventilen** und korrosionsbeständige Legierungen (**martensitischer Edelstahl, Super Duplex, Nickellegierungen, Titanlegierungen und AISI 4340**).
+- **Praktiker aus dem Bereich Pumpen, Getriebe und rotierende Anlagen:** Brauchen ein wiederholbares **Berechnungsblatt für Wellen unter kombinierter Biegung und Torsion**, um Dauerfestigkeitsgrenzen bei zyklischer Belastung, statische Streckgrenzenreserven und Überlastungsrisiken zu prüfen, ohne die Mathematik für jedes Projekt neu zu erfinden.
+- **Technische Einkäufer, Kosteningenieure und QA-Prüfer:** Brauchen eine zugängliche **Entscheidungstabelle für Technik und Wirtschaftlichkeit**, um Lieferantenzeichnungen zu prüfen—unterdimensionierte Wellen vor einem Ausfall im Feld zu erkennen und überdimensionierte Legierungswellen zu identifizieren, bevor sie die BOM aufblähen.
+
+---
+
+## Häufige Schmerzpunkte bei der Wellenauslegung und automatisierte Lösungen
+
+| Realer Schmerzpunkt bei der Auslegung | Warum er Karriere- und Wirtschaftlichkeitsrisiken schafft | Wie dieses DIN-743-Werkzeug ihn löst |
 | :--- | :--- | :--- |
-| **Raten bei den Dauerfestigkeits-Sicherheitsfaktoren der Welle ($S_f$)** | Grobe Schätzungen führen zu abgelehnten Design-Reviews, unangenehmen Kundenfragen oder Ermüdungsrissen im Feld. | Berechnet automatisch **dynamische Dauerfestigkeits-** und **statische Streckgrenzen-Sicherheitsfaktoren** gegen die DIN 743 Grenzwerte mit klaren **PASS / FAIL**-Kennzeichnungen. |
-| **Schwer auffindbare Daten exotischer Legierungen** | Standard-Lehrbuchtabellen für Kohlenstoffstahl versagen bei der Auslegung korrosionsbeständiger oder hochbelasteter Wellen. | Eingebaute Regeln für **martensitischen rostfreien Stahl, Super Duplex, Nickellegierungen, Titanlegierungen und AISI 4340** über **4 Zugfestigkeitsbereiche ($R_m$)**. |
-| **Fehleranfällige Mathematik für mehrachsige Lasten** | Die manuelle Kombination von Biegemomenten, Torsionsschub und Axialkräften macht Fehler leicht zu übersehen. | Integrierte **von-Mises-Vergleichsspannungs-Engine**, die Wechsel- und Mittelasten für **Biegung, Torsion und Axialschub** kombiniert. |
-| **Übersehene Kerb- und Geometrieeffekte** | Das Ignorieren von Wellenabsätzen, Rundungen und Keilnuten verbirgt lokale Spannungsspitzen, die vorzeitige Brüche auslösen. | Echtzeitberechnung der **geometrischen Spannungskonzentration ($K_t$)**, der **Ermüdungskerbfaktoren ($K_f$)** und der **Größenabminderungsfaktoren ($K_d$)**. |
-| **Vergleich der rohen Nennspannung mit Katalogwerten** | Das Weglassen der Oberflächenrauheit und der Abminderung nach der Versagensschwere des Betriebs überschätzt die echte Wellenkapazität um 30 %–60 %. | Automatisierte Abminderung über **5 Oberflächenzustände $\times$ 4 $R_m$-Intervalle**, kalibriert für **6 Klassifikationen der Ventilbetriebszustände**. |
-| **Zerbrechliche Tabellen & defekte Zellverknüpfungen** | Das Kopieren-Einfügen oder Ziehen von Formeln in älteren Excel-Tabellen verfälscht Batch-Berechnungen unbemerkt. | **Automatisierte Architektur ganz ohne Ziehen** – fügen Sie Ihre Rohdaten ein und lassen Sie alle **22 integrierten Berechnungsregeln** automatisch aktualisieren. |
+| **Raten von Sicherheitsfaktoren der Wellendauerfestigkeit ($S_f$)** | Grobe Schätzungen führen zu abgelehnten Konstruktionsbesprechungen, unangenehmen Kundenfragen oder Dauerfestigkeitsrissen im Feld. | **Kostenlos & Pro:** Berechnet automatisch die **dynamische Dauerfestigkeit** und die **statische Streckgrenzen-Sicherheit** gegen DIN-743-Grenzwerte mit klaren **BESTANDEN / NICHT BESTANDEN**-Markierungen. |
+| **Schwer auffindbare Daten exotischer Legierungen** | Übliche Tabellen für unlegierten Baustahl versagen in korrosiven oder hochbelasteten Ventil-/Wellenanwendungen. | **Kostenlos & Pro:** Integrierte Regeln für **martensitischen Edelstahl, Super Duplex, Nickellegierungen, Titanlegierungen und AISI 4340** über **4 Zugfestigkeitsklassen ($R_m$)**. |
+| **Fehleranfällige Mathematik mehrachsig belasteter Wellen** | Das manuelle Kombinieren von Biegemomenten, Torsionsschub und Axialkräften macht Fehler leicht übersehbar. | **Kostenlos & Pro:** Integrierter **Von-Mises-Vergleichsspannungs-Rechner**, der wechselnde und mittlere Lasten für **Biegung, Torsion und Axialschub** kombiniert. |
+| **Übersehene Kerb-, Größen- und Oberflächenabschläge** | Der direkte Vergleich roher Nennspannungen mit Katalogwerten überschätzt die reale Tragfähigkeit um 30 % bis 60 %. | **Kostenlos & Pro:** Echtzeit-**Spannungsspitze ($K_t$)**, **Kerbfaktor ($K_f$)**, **Größenabminderung ($K_d$)** und **5 Oberflächenzustände $\times$ 4 $R_m$-Intervalle**, kalibriert für **6 Ventil-Betriebsklassen**. |
+| **Blindes Over-Engineering (15 %-35 % BOM-Verschwendung)** | Das Prüfen einer Legierung nach der anderen führt zu überdimensionierten Durchmessern oder unnötigen Upgrades auf teure exotische Stangenware. | **Pro Suite:** **Kostenoptimierer für 5 Legierungen im direkten Vergleich** berechnet rückwärts den **minimalen sicheren Durchmesser** für jede Legierung und hebt den kostengünstigsten konformen Gewinner hervor. |
+| **Panik vor der leeren Berichtsseite und englischem Schreiben** | Eine Zahl in Excel reicht nicht, wenn der Vorgesetzte oder der Kunde im Ausland eine formelle, unterschriebene PDF-Einreichung verlangt. | **Pro Suite:** **Berichtsregister für die Geschäftsführung mit einem Klick** mit Deckblatt, Änderungshistorie, Freigabefeld und **automatisch verfassten formellen englischen technischen Schlussfolgerungen**. |
 
 ---
 
-## Wählen Sie Ihren Workflow: Manuelle Nachschlagearbeit vs. kostenloser Web-Rechner vs. kostenlose Excel-Arbeitsmappe
+## Editionen vergleichen: Kostenloser Web-Rechner vs. kostenloser Excel-Starter (`$0`) vs. Pro Excel Suite (`$29`)
 
-Sowohl die Browser-App als auch die Excel-Arbeitsmappe sind kostenlos zugänglich – wählen Sie das Format, das zu Ihrer heutigen Arbeitsweise passt:
+Starten Sie völlig kostenlos mit der Browser-App oder der Excel-Starter-Edition für `$0`—und wechseln Sie zu **Pro**, wann immer Sie eine BOM-Kostenoptimierung über mehrere Legierungen und einreifefertige Unterlagen für Vorgesetzte/Kunden brauchen:
 
-| Workflow-Dimension | Manuelle DIN 743 Nachschlag / Notizzettel | Kostenloser Online-Web-Rechner | Automatisierte Excel-Arbeitsmappe (`.xlsx`) – **Kostenlos / Zahl nach Wunsch** |
+| Workflow-Dimension | Kostenloser Online-Web-Rechner (`$0`) | Kostenlose Excel-Starter-Edition (`.xlsx`, `$0`) | Pro Excel Commercial Suite (`.xlsx`, `$29`) |
 | :--- | :--- | :--- | :--- |
-| **Am besten geeignet für** | Akademisches Studium oder grobe Handrechnungen | Schnelle Einzelwellenprüfungen im Browser | **Reale Konstruktion, Batch-Auslegung, Lieferantenaudits & Kundenberichte** |
-| **Legierungs- & Materialabdeckung** | Manuelle Nachschlagearbeit in Lehrbuchtabellen | Gängige technische Grundstähle | **22 vorprogrammierte Regeln (martensitischer rostfreier Stahl, Super Duplex, Nickel, Titan, 4340)** |
-| **Matrix Oberflächenfinish $\times$ $R_m$** | Manuelle Interpolation von DIN-Diagrammen | Einzelpunkt-Eingabe der Oberfläche | **Automatisierte Kreuzzuordnungsmatrix aus 5 Oberflächenzuständen $\times$ 4 $R_m$-Bereichen** |
-| **Ventilbetriebszustände** | Individuelle manuelle Abminderung erforderlich | Nur allgemeine mechanische Belastung | **Vorkalibriert für 6 Klassifikationen der Ventilbetriebszustände** |
-| **Wartung der Tabellenkalkulation** | Hohes Risiko defekter Formeln | Wird beim Browser-Refresh zurückgesetzt | **100 % automatisch aktualisierend (kein Formelziehen, kein Klicken auf Zellränder)** |
-| **Ergebnisse & Prüfpfad** | Unstandardisierte Notizen | Nur kurze Bildschirmprüfung | **Offline-Batch-Zeilen, editierbare Eingaben, sauberer prüfungsfertiger PDF-Export** |
+| **Am besten geeignet für** | Sofortige Einzelwellen-Prüfungen im Browser | **Tägliche Dauerfestigkeitsprüfung und Offline-Auslegung von Stapeln** | **BOM-Kostenreduzierungs-Pitches und formelle Einreichungen bei Kunden/QA** |
+| **22 integrierte Legierungs- und Ventilregeln** | Standard-Basisstähle | **Enthalten** (martensitischer Edelstahl, Super Duplex, Nickel, Titan, 4340) | **Enthalten** (vollständige Engine mit 22 Regeln) |
+| **Matrix 5 Oberflächenzustände $\times$ 4 $R_m$** | Eingabe eines einzelnen Oberflächenpunkts | **Enthalten** (automatische Zuordnung) | **Enthalten** (automatische Zuordnung) |
+| **6 Ventil-Betriebsklassen** | Allgemeine mechanische Belastung | **Enthalten** (vorkalibrierte Abminderung) | **Enthalten** (vorkalibrierte Abminderung) |
+| **Stapeleingabe ohne Formel-Ziehen** | Einzelne Sitzung (wird bei Aktualisierung zurückgesetzt) | **Enthalten** (Offline-Zeilen zum Einfügen und Loslegen) | **Enthalten** (Offline-Zeilen zum Einfügen und Loslegen) |
+| **Kostenoptimierer für 5 Legierungen und minimaler sicherer Durchmesser** | Nicht enthalten | Nicht enthalten | **Enthalten** (Kosten/kg eingeben -> hebt sicherste Legierung mit geringsten Kosten hervor) |
+| **Berechnungsbericht für die Geschäftsführung mit einem Klick** | Nicht enthalten | Einfache Zusammenfassung zum Ausdrucken | **Enthalten** (Deckblatt, Änderungshistorie, Freigabe und automatisch verfasste englische Schlussfolgerungen) |
+| **Preis** | **Kostenlos (`$0`)** | **Kostenlos (`$0`)** | **`$29` einmalig (30-Tage-Garantie)** |
 
 ---
 
-## In 4 Schritten von rohen Abmessungen zu einer sicheren Entscheidung
+## Von rohen Abmessungen in 4 Schritten zu einer sicheren Entscheidung
 
-Sie müssen keine Formeln aufbauen und keine DIN-Notation auswendig lernen, um saubere, belastbare Berechnungen zu erzeugen:
+Sie müssen keine Excel-Formeln schreiben und keine DIN-Notation auswendig lernen, um saubere, belastbare Berechnungen zu erstellen:
 
-### Schritt 1: Schnellen Einzelwellenfall im Browser testen
-Öffnen Sie den [**kostenlosen Online-DIN 743 Wellenrechner**](https://hyvoid.github.io/DIN-743-Shaft-Calculations/) und geben Sie Ihren Wellendurchmesser ($d$), das kritische Geometriemerkmal (Rundungsradius, Nut oder Keilnut) und die Lasten ein, um zu sehen, wie die Geometrie die Spannungskonzentration bestimmt.
+### Schritt 1: Schnellen Fall einer einzelnen Welle im Browser testen
+Öffnen Sie den [**kostenlosen Online-DIN-743-Rechner für Wellen**](https://hyvoid.github.io/DIN-743-Shaft-Calculations/) und geben Sie Ihren Wellendurchmesser ($d$), das kritische Geometriemerkmal (Radiusübergang, Nut oder Passfedernut) und die Lasten ein, um zu sehen, wie die Geometrie die Spannungsspitze beeinflusst.
 
-### Schritt 2: Werkstoffgüte & Oberflächenfinish abgleichen
-Wählen Sie die Legierung und den Bearbeitungszustand Ihrer Welle oder Ventilspindel. Die Engine bewertet automatisch, wie **Zugfestigkeit ($R_m$)**, **Streckgrenze ($R_{p0.2}$)** und **Oberflächenrauheit ($R_z$)** Ihre reale Bauteil-Dauerfestigkeitsgrenze bestimmen.
+### Schritt 2: Materialgüte und Oberflächenfinish zuordnen
+Wählen Sie die Legierung Ihrer Welle bzw. Ihres Ventilschafts und den Bearbeitungszustand. Die Engine bewertet automatisch, wie **Zugfestigkeit ($R_m$)**, **Streckgrenze ($R_{p0.2}$)** und **Oberflächenrauheit ($R_z$)** die tatsächliche Dauerfestigkeitsgrenze Ihres Bauteils bestimmen.
 
-### Schritt 3: Kombinierte Lasten & Betriebsschwere anwenden
-Geben Sie Ihr betriebliches **Biegemoment**, **Torsionsmoment** und **Axialschub** ein und wählen Sie dann die Betriebsschwere, um sofortiges **PASS / FAIL**-Feedback gegen die DIN 743 Kriterien zu erhalten.
+### Schritt 3: Kombinierte Lasten und Betriebsbelastung anwenden
+Geben Sie Ihr **Biegemoment**, Ihr **Torsionsmoment** und Ihren **Axialschub** im Betrieb ein und wählen Sie die Betriebsbelastung, um sofortiges Feedback zu **BESTANDEN / NICHT BESTANDEN** nach DIN-743-Kriterien zu erhalten.
 
-### Schritt 4: Mit der kostenlosen automatisierten Excel-Arbeitsmappe auf echte Projekte skalieren
-Bereit, Ihre Berechnungen zu speichern, mehrere Konstruktionsoptionen nebeneinander zu prüfen oder einen prüfungsfertigen Bericht zu exportieren? Holen Sie sich die [**automatisierte DIN 743 Excel-Arbeitsmappe für Wellen- & Ventilberechnungen (Kostenlos / Zahl nach Wunsch)**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=din-743-shaft-strength).
+### Schritt 4: Workflow nach Excel übernehmen — kostenloser Starter (`$0`) oder Pro Suite (`$29`)
+Möchten Sie Ihre Berechnungen speichern, Offline-Stapelprüfungen für Legierungen im Schwerlastbetrieb durchführen oder ein kostenoptimiertes Berechnungspaket präsentieren? Holen Sie sich das Excel-Arbeitsbuch auf unserer offiziellen Produktseite:
 
-<img width="1920" height="790" alt="Automated DIN 743 Excel Dashboard Preview" src="https://github.com/user-attachments/assets/9ffa110b-aa4a-4650-bfe3-ddd5105abfec" />
+<img width="1920" height="790" alt="Vorschau des automatisierten DIN-743-Excel-Dashboards" src="https://github.com/user-attachments/assets/9ffa110b-aa4a-4650-bfe3-ddd5105abfec" />
 
-- **Logik auf Senior-Level, Einsteigerfreundliche Bedienung:** Komplexe DIN 743 Dauerfestigkeitstheorie und kaufmännische Risikoprüfungen sind in **22 automatisierte Zuordnungsregeln** verpackt, sodass Sie vom ersten Tag an zuverlässige Ergebnisse erhalten.
-- **Entwickelt für stark beanspruchte Industriematerialien:** Deckt **martensitischen rostfreien Stahl, Super-Duplex-rostfreien Stahl, Nickellegierungen, Titanlegierungen und AISI 4340** ab, kreuzreferenziert über **5 Oberflächenzustände $\times$ 4 $R_m$-Bereiche** und **6 Klassifikationen der Ventilbetriebszustände**.
-- **Echte Einfügen-und-Los-Automatisierung:** Kein Ziehen von Zellrändern, keine defekten VLOOKUPs, keine Makros zur Fehlersuche. Laden Sie die `.xlsx`-Datei herunter, fügen Sie Ihre Abmessungs- und Lastdaten in die Eingabespalten ein und erzeugen Sie sofort saubere technische und kaufmännische PASS/FAIL-Berichte.
+- **Kostenlose Starter-Edition (`$0`):** Gibt Ihnen die **vollständige automatisierte DIN-743-Engine mit 22 Regeln** für **martensitischen Edelstahl, Super Duplex, Nickellegierungen, Titanlegierungen und AISI 4340** über **5 Oberflächenfinish-Zustände $\times$ 4 $R_m$-Klassen** und **6 Ventil-Betriebsklassen**. Fügen Sie Ihre Abmessungs- und Lastzeilen ein—kein Formel-Ziehen, sofortige technische Prüfung auf BESTANDEN/NICHT BESTANDEN.
+- **Pro Commercial Suite (`$29`):** Ergänzt den **Kostenoptimierer für 5 Legierungen im direkten Vergleich** (löst automatisch rückwärts den minimalen sicheren Durchmesser pro Legierung anhand Ihrer Materialpreise pro kg) und das **Berechnungsregister für die Geschäftsführung mit einem Klick** (Deckblatt, Änderungshistorie, Freigabefeld und dynamisch durch `IF` gesteuerte formelle englische Schlusssätze, bereit für den PDF-Export).
 
-<img width="1920" height="790" alt="22 Pre-Programmed Material and Valve Rules Preview" src="https://github.com/user-attachments/assets/b30e51ae-fade-4f83-8869-7de538238ee4" />
+<img width="1920" height="790" alt="Vorschau der 22 vorprogrammierten Material- und Ventilregeln" src="https://github.com/user-attachments/assets/b30e51ae-fade-4f83-8869-7de538238ee4" />
 
-👉 [**Automatisierte DIN 743 Excel-Arbeitsmappe holen (Kostenlos / Zahl nach Wunsch – `$0+`) →**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=din-743-shaft-strength)
+- 📥 [**Kostenlose Excel-Starter-Edition (`$0`) herunterladen ->**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=readme_step4_free&utm_campaign=din743_free_starter)
+- 🚀 [**Kostenoptimierung für 5 Legierungen und kundenreife englische Berichte nötig? Wählen Sie die Pro Suite (`$29`) auf derselben Seite ->**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=readme_step4_pro&utm_campaign=din743_pro_suite)
 
 ---
 
-## Die kaufmännische Logik: Warum DIN 743 Ihren Ruf und Ihre Marge schützt
+## Die wirtschaftliche Logik: Sicherheitsrisiko und Margenverlust gleichzeitig lösen
 
-Auf dem Papier sieht die Wellenberechnung wie reine Mechanik aus. In der Praxis ist der **DIN 743 Nachweis ein Schutzschild für kaufmännische Entscheidungen**. Die meisten teuren Versagungen passieren nicht, weil jemand die grundlegende Mathematik vergessen hat – sie passieren, weil sich Teams auf verstreute Notizen oder nicht kalibrierte Abkürzungen verlassen, die zwei teure blinde Flecken verbergen:
+Auf dem Papier sieht die Wellenberechnung wie reine Mechanik aus. In der Praxis **schützt der Dauerfestigkeitsnachweis nach DIN 743 sowohl Ihre technische Glaubwürdigkeit als auch den Projektertrag**. Die meisten teuren Konstruktionsfehler fallen in zwei verschiedene blinde Flecken—hier ist, wie unsere kostenlose und die Pro-Edition jeweils damit umgehen:
 
-### Blinder Fleck 1: Die Falle der „Nennspannung“ (Feldversagungen & teure Nacharbeit)
-Eine häufige Abkürzung ist der direkte Vergleich der rohen **Nennspannung** mit der Dauerfestigkeits- oder Streckgrenze eines Materialkatalogs.
-- **Die technische Realität:** Keilnuten, Absatzschultern, größere Wellendurchmesser, bearbeitete Oberflächenrauheit und harte Ventil-Einsatzzyklen reduzieren die tatsächliche Dauerfestigkeitskapazität eines Bauteils routinemäßig um **30 % bis 60 %**.
-- **Die geschäftliche Auswirkung:** Eine Welle, die bei einer vereinfachten Prüfung „sicher“ aussieht, kann nach wenigen tausend Zyklen im Betrieb brechen – mit ungeplanten Stillständen, Garantieansprüchen und verlorenem Kundenvertrauen.
+### Blinder Fleck 1: Die Falle der "Nennspannung" — *in der kostenlosen Starter-Edition (`$0`) gelöst*
+Eine gängige Abkürzung besteht darin, die rohe **Nennspannung** direkt mit der Dauerfestigkeits- oder Streckgrenze eines Materialkatalogs zu vergleichen.
+- **Die technische Realität:** Passfedernuten, Absatzstufen, größere Wellendurchmesser, bearbeitete Oberflächenrauheit und raue Ventil-Betriebszyklen reduzieren die tatsächliche Dauerfestigkeit eines Bauteils routinemäßig um **30 % bis 60 %**.
+- **Die betriebswirtschaftliche Wirkung:** Eine Welle, die in einer vereinfachten Prüfung "sicher" aussieht, kann nach wenigen tausend Zyklen im Betrieb brechen—mit ungeplanten Stillstandszeiten, Garantieansprüchen und fehlgeschlagenen QA-Audits.
 
-#### Schnelles Beispiel: Rohe Nennspannungsprüfung vs. automatisierte DIN 743 Prüfung
-- **Naive Nennspannungsprüfung:** Nennbiegespannung von `$185\text{ MPa}$` gegenüber Katalog-Dauerfestigkeitsgrenze von `$210\text{ MPa}$` $\rightarrow$ sieht wie **PASS** aus.
-- **Automatisierte DIN 743 Prüfung:** Nach Anwendung von Kerbsensitivität, Größenabminderung, **5-stufiger Oberflächenrauheit** und **6-stufigen Ventilbetriebsfaktoren** sinkt die tatsächliche zulässige Dauerfestigkeitsgrenze auf `$168\text{ MPa}$`.
+#### Schnellbeispiel: Rohe Nennprüfung vs. automatisierte DIN-743-Prüfung
+- **Naive Nennprüfung:** Nennbiegespannung `$185\text{ MPa}$` gegen Katalog-Dauerfestigkeitsgrenze `$210\text{ MPa}$` $\rightarrow$ sieht aus wie **BESTANDEN**.
+- **Automatisierte DIN-743-Prüfung (kostenlos & Pro):** Nach Anwendung von Kerbempfindlichkeit, Größenabminderung, **Oberflächenrauheit mit 5 Zuständen** und **Ventil-Betriebsfaktoren mit 6 Klassen** sinkt die tatsächlich zulässige Dauerfestigkeitsgrenze auf `$168\text{ MPa}$`.
 
 ```text
 Naive Check:
@@ -127,97 +130,98 @@ DIN 743 Corrected Check:
 185 MPa > 168 MPa  ->  FAIL (Catch & Fix Before Manufacturing)
 ```
 
-### Blinder Fleck 2: Blindes Over-Engineering (Überteuerte Angebote & schrumpfende Margen)
-Wenn Ingenieure oder Einkäufer nicht sicher wissen, wie eine Legierung über bestimmte $R_m$-Bereiche oder Betriebsklassen hinweg abschneidet, polstern sie Konstruktionen mit willkürlichen „Angstmargen“ auf – überdimensionieren den Wellendurchmesser oder springen verfrüht von **martensitischem rostfreiem Stahl / 4340** zu extrem teuren **Nickel- oder Titanlegierungen**.
-- **Die technische Realität:** Eine Erhöhung des Wellendurchmessers um nur 20 % erhöht das Stangenmaterialgewicht um über 40 % und erzwingt größere und teurere Stellantriebe, Lager und Gehäuse.
-- **Die geschäftliche Auswirkung:** Aufgeblähte Stücklistenkosten verlieren Wettbewerbsausschreibungen oder fressen still 15 %–35 % Ihrer Bruttomarge auf.
+### Blinder Fleck 2: Blindes Over-Engineering und Berichtsreibung — *in der Pro Suite (`$29`) automatisch gelöst*
+Sobald eine Konstruktion die grundlegenden Festigkeitsprüfungen besteht, kosten zwei betriebliche Engstellen Ingenieuren weiterhin Marge und Stunden:
 
-### Wie diese kostenlose Arbeitsmappe Ihnen auf beiden Wegen zum Erfolg verhilft
-1. **Verteidigen Sie Ihre Sicherheitsmargen:** Erzwingt automatisch die DIN 743 Abminderung über **5 Oberflächenzustände $\times$ 4 $R_m$-Intervalle** und **6 Ventil-Einsatzklassen**, damit riskante Konstruktionen nie in die Produktion gelangen.
-2. **Optimieren Sie Materialkosten in Sekunden:** Vergleichen Sie **martensitischen rostfreien Stahl, Super Duplex, Nickel, Titan und 4340** direkt nebeneinander, um den kostengünstigsten konformen Werkstoff und den minimalen sicheren Durchmesser zu wählen – und liefern Sie Ihrem Team sofortigen kommerziellen Mehrwert.
-
----
-
-## Über Theseus Workshop – Sofort einsatzbereite Entscheidungs-Toolkits
-
-Diese DIN 743 Arbeitsmappe ist unser kostenloses Community-Starterkit von **Theseus Workshop**.
-
-Wir entwickeln leichtgewichtige, einsatzbereite Excel-Vorlagen und Entscheidungsrechner für reale Engineering-, Bau- und Industriearbeitsabläufe – speziell für Praktiker, die **Struktur auf Senior-Level, schnelle Ergebnisse und keine aufgeblähte Software** wollen, ohne Wochen mit dem Aufbau von Modellen von Grund auf zu verbringen.
-
-> **Unser Kern-Designprinzip:** Die richtigen Branchenregeln, Validierungen und Entscheidungsergebnisse in einem sauberen Arbeitsbereich bündeln – damit Sie in wenigen Minuten sicher über hochriskante technische und kaufmännische Fragen entscheiden können.
-
-- 📥 **Holen Sie sich dieses kostenlose Toolkit (`$0+` Zahl nach Wunsch):** [**Automatisierte DIN 743 Excel-Arbeitsmappe für Wellen & Ventile herunterladen**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=din-743-shaft-strength)
-- 🧰 **Benötigen Sie weitere einsatzbereite Geschäfts- und Engineering-Entscheidungs-Toolkits?** Wenn diese kostenlose Vorlage Ihnen heute Stunden spart, entdecken Sie unsere komplette Bibliothek sofort einsatzbereiter Tabellenkalkulationen für **Kostenschätzung, Projektsteuerung, BOQ-Aufmaß und industrielle TCO-Analyse** auf [**TheseusWorkshop.com**](https://www.theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20about%20section&utm_content=din-743-shaft-strength).
+1. **15 % bis 35 % BOM-Überausgaben:** Wenn Teams unsicher sind, wie sich verschiedene Legierungen über die Zugfestigkeitsklassen verhalten, fügen sie willkürliche "Sicherheitszuschläge" hinzu—sie überdimensionieren den Wellendurchmesser (Erhöhung des Stangenwarengewichts um über 40 %) oder springen vorschnell von **17-4PH / AISI 4340** zu extrem teurem **Inconel 718 oder Titan**.
+   - **Wie Pro das löst:** Geben Sie Preise pro kg für bis zu **5 Kandidatenlegierungen** nebeneinander ein. Der **Kostenoptimierer** löst automatisch den **minimalen sicheren Durchmesser** für jede Legierung rückwärts auf und hebt die einzige **sichere, pro Welle günstigste Wahl** hervor—mit konkreten Zahlen für Ihren Vorgesetzten oder das Einkaufsteam: *"Wir haben die DIN-743-Sicherheitskriterien erfüllt und die Materialkosten pro Schaft um 22 % gesenkt."*
+2. **Stress mit der leeren Berichtsseite:** Ein berechneter Sicherheitsfaktor in einer Tabellenzelle wird nicht automatisch zu einem professionellen Dokument, das Sie einem Vorgesetzten oder Kunden im Ausland per E-Mail senden können.
+   - **Wie Pro das löst:** Das **Berichtsregister für die Geschäftsführung** erzeugt ein druckreifes PDF-Paket mit Deckblatt, Änderungshistorie, Freigabefeld des Prüfers und **automatisch verfassten formellen englischen technischen Schlussfolgerungen** (zum Beispiel gibt es bei `$S_f = 1.38 < 1.50$` automatisch aus: *"FAIL: Current design does not meet target safety factor. Recommended action: increase fillet radius or upgrade material grade before manufacturing release."*).
 
 ---
 
-## Weitere Entscheidungs-Toolkits dieser Serie entdecken
+## Über Theseus Workshop — Plug-and-Play-Entscheidungswerkzeuge
 
-Suchen Sie dieselbe Einfügen-und-Los-Struktur für andere kaufmännische und technische Workflows? Werfen Sie einen Blick auf unsere Schwester-Repositories:
+Dieses DIN-743-Werkzeug wurde von **Theseus Workshop** erstellt.
 
-- **[construction-estimating](https://github.com/HyVoid/construction-estimating)** – *Was wird dieser Bauumfang unter den aktuellen Annahmen kosten?* Standardisieren Sie Angebotskalkulationen und verwandeln Sie abgeschlossene Schätzungen in wiederverwendbare Kostenbibliotheken.
-- **[aia-construction-cost-tracker-excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** – *Wie verhalten sich Schätzungen und erfasste Kosten bis zur Übergabe?* Verfolgen Sie geschätzte vs. tatsächliche Kosten mit AIA-Standardstrukturen.
-- **[construction-project-management-excel](https://github.com/HyVoid/construction-project-management-excel)** – *Wie sieht unsere reale Projektfinanzlage nach Änderungsaufträgen und Abrechnungen aus?* Integrieren Sie Budgets, Änderungsaufträge, Baufortschrittsabrechnungen und Cashflow in einem Steuerungsframework.
-- **[industrial-energy-tco-calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** – *Welche Energieoption liefert die niedrigsten echten Gesamtkosten des Eigentums?* Vergleichen Sie industrielle Energiequellen durch Normierung von Brennstoffkosten, Wirkungsgrad, Capex und Lebenszykluskosten.
-- **[residential-boq-template](https://github.com/HyVoid/residential-boq-template)** – *Was wird dieses Wohnbauprojekt kosten und welche Gewerke driften über das Budget?* Schätzen Sie Kosten aus BOQ-Aufmaßen und verfolgen Sie genehmigte Budgets gegen Ist-Ausgaben.
-- **[tunnel-cost-estimator-boq-excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** – *Was wird dieses Bohr-und-Spreng-Tunnelprojekt unter dem angenommenen Taktzyklus kosten?* Schätzen Sie Aushub, Bohren, Sprengen, Ausbau, Ausrüstung und Arbeit in ein strukturiertes BOQ.
-- **[Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** – *Lassen sich alle Fundament-Angebotszahlen auf gemessene Abmessungen zurückverfolgen?* Automatisieren Sie Betonvolumina, Schalung, Erdarbeiten, Biegeformenlisten (BBS) und BOQ-Kalkulation.
+Wir entwerfen leichte, sofort einsetzbare Excel-Vorlagen und Entscheidungsrechner für reale technische, bauliche und industrielle Geschäftsabläufe—speziell für Praktiker, die **Struktur auf Expertenniveau, schnelle Ergebnisse und keine Software-Aufblähung** wollen, ohne wochenlang Modelle von Grund auf zu bauen.
 
-👉 [**Alle einsatzbereiten Toolkits auf TheseusWorkshop.com durchstöbern**](https://www.theseusworkshop.com/)
+> **Unser zentrales Gestaltungsprinzip:** Bringen Sie die richtigen Branchenregeln, Validierungen und Entscheidungsergebnisse in einem sauberen Arbeitsbereich zusammen—damit Sie technische und betriebswirtschaftliche Entscheidungen mit hohem Einsatz in Minuten sicher treffen können.
+
+- 📥 **Kostenlos starten (`$0`) oder auf Pro aufrüsten (`$29`):** [**Holen Sie sich das DIN-743-Wellen- und Ventil-Excel-Werkzeug bei Theseus Workshop**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=readme_about&utm_campaign=din743_dual_tier)
+- 🧰 **Weitere betriebswirtschaftliche und technische Entscheidungswerkzeuge entdecken:** Durchstöbern Sie unsere vollständige Bibliothek sofort einsetzbarer Tabellen für **Kostenschätzung, Projektsteuerung, BOQ-Mengenermittlung und industrielle TCO-Analyse** auf [**TheseusWorkshop.com**](https://www.theseusworkshop.com?utm_source=github&utm_medium=readme_about_store&utm_campaign=store_discovery).
 
 ---
 
-## Fragen, Feedback & Produkt-Updates
+## Weitere Entscheidungswerkzeuge dieser Serie entdecken
 
-Wir verbessern dieses Toolkit aktiv auf Basis realer Workflows für DIN 743 Wellenauslegung, kombinierte Lastdauerfestigkeit und Material-/Kerb-Nachweise:
+Sie suchen dieselbe Einfügen-und-loslegen-Struktur für andere betriebswirtschaftliche und technische Abläufe? Sehen Sie sich unsere begleitenden Repositories an:
 
-- **Fragen & Workflow-Passung:** [Fragen Sie zu Wellengeometrie, Lastfällen, Biege-/Torsions-/Axialeingaben, Materialregeln, Kerbsensitivität oder Betriebsklassifikationen](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Feature-Ideen & Anfragen:** [Schlagen Sie neue Wellengeometrien, Legierungsdatensätze, Betriebsfälle oder Berichtsansichten vor](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Technischen Fehler melden:** [Übermitteln Sie ein Problem über das Fehlerbericht-Formular von DIN-743-Shaft-Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations/issues/new?template=bug-report.yml)
-- **Release-Notes & Updates:** [Folgen Sie den Wartungs- und Verbesserungsprotokollen](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+- **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — *Was kostet dieser Bauumfang unter den aktuellen Annahmen?* Standardisieren Sie die Angebotskalkulation und machen Sie abgeschlossene Schätzungen zu wiederverwendbaren Kostenbibliotheken.
+- **[aia-construction-cost-tracker-excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — *Wie verhalten sich Schätz- und verfolgte Kosten über die Abwicklung hinweg?* Verfolgen Sie geschätzte vs. tatsächliche Kosten mit Strukturen nach AIA-Standard.
+- **[construction-project-management-excel](https://github.com/HyVoid/construction-project-management-excel)** — *Wo steht unser Projekt nach Änderungsaufträgen und Abrechnung tatsächlich finanziell?* Integrieren Sie Budgets, Änderungsaufträge, Abschlagsrechnungen und Cashflow in einem Steuerungsrahmen.
+- **[industrial-energy-tco-calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** — *Welche Energieoption liefert die niedrigsten tatsächlichen Gesamtkosten des Lebenszyklus?* Vergleichen Sie industrielle Energiequellen durch Normalisierung von Brennstoffkosten, Wirkungsgrad, CAPEX und Lebenszykluskosten.
+- **[residential-boq-template](https://github.com/HyVoid/residential-boq-template)** — *Was kostet dieses Wohnbauprojekt und welche Gewerke laufen aus dem Budget?* Schätzen Sie Kosten aus BOQ-Mengenermittlungen und verfolgen Sie genehmigte Budgets gegen die tatsächlichen Ausgaben.
+- **[tunnel-cost-estimator-boq-excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — *Was kostet dieses Spreng- und Bohr-Tunnelprojekt bei angenommenem Zyklus?* Schätzen Sie Aushub, Bohrung, Sprengung, Ausbau, Ausrüstung und Arbeit in einer strukturierten BOQ.
+- **[Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — *Kann ich jede Zahl eines Fundamentangebots auf gemessene Abmessungen zurückführen?* Automatisieren Sie Betonvolumen, Schalung, Erdarbeiten, Bewehrungsstahl-Listen (BBS) und BOQ-Preise.
 
-> **Hinweis zu Datenschutz & Reproduzierbarkeit:** Bitte posten Sie keine vertraulichen Kundenzeichnungen, proprietären CAD-Dateien, Lieferantenberichte oder unveröffentlichte Produktspezifikationen in öffentlichen Threads. Teilen Sie vereinfachte Geometrie und synthetische Lastwerte mit dem kleinstmöglichen reproduzierbaren Beispiel (Tabellenblattname, Eingabezelle, erwartetes vs. tatsächliches Ergebnis) und geben Sie an, ob das Problem in der Browser-App, der Google Sheets-Vorschau oder der Excel-Arbeitsmappe auftrat. Öffentliche Diskussionen stellen keine formale, unterschriebene technische Designprüfung dar.
+👉 [**Alle sofort einsetzbaren Werkzeuge auf TheseusWorkshop.com ansehen**](https://www.theseusworkshop.com/)
 
 ---
 
-## Technische Details & Berechnungsarchitektur
+## Fragen, Feedback und Produktupdates
+
+Wir verbessern dieses Werkzeug aktiv auf Basis realer DIN-743-Wellenauslegung, Dauerfestigkeit bei kombinierten Lasten und Material-/Kerb-Workflows:
+
+- **Fragen und Passung zum Workflow:** [Fragen Sie zu Wellengeometrie, Lastfällen, Biege-/Torsions-/Axialeingaben, Materialregeln, Kerbempfindlichkeit oder Betriebsklassen](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Funktionsideen und Anfragen:** [Schlagen Sie neue Wellengeometrien, Legierungseinträge, Betriebsfälle oder Berichtsansichten vor](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Technischen Fehler melden:** [Senden Sie ein Issue über das Fehlerformular von DIN-743-Shaft-Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations/issues/new?template=bug-report.yml)
+- **Versionshinweise und Updates:** [Verfolgen Sie Wartungs- und Verbesserungsprotokolle](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+
+> **Hinweis zu Datenschutz und Reproduzierbarkeit:** Bitte veröffentlichen Sie keine vertraulichen Kundenzeichnungen, geschützten CAD-Dateien, Lieferantenberichte oder unveröffentlichten Produktspezifikationen in öffentlichen Threads. Teilen Sie eine vereinfachte Geometrie und synthetische Lastwerte mit dem kleinsten reproduzierbaren Beispiel (Arbeitsblattname, Eingabezelle, erwartetes vs. tatsächliches Ergebnis) und geben Sie an, ob das Problem in der Browser-App, der Google-Sheets-Vorschau, dem kostenlosen Starter-Arbeitsbuch oder dem Pro-Arbeitsbuch auftrat. Öffentliche Diskussionen stellen keine formelle, gestempelte technische Konstruktionsprüfung dar.
+
+---
+
+## Technische Details und Berechnungsarchitektur
 
 <details>
-<summary><strong>Zum Aufklappen:</strong> Architektur der Arbeitsmappe, 3 klassische Ingenieur-Fallen, durchgerechnetes Ventilspindel-Beispiel, Formeln & Validierungsregeln (Für technische Prüfer)</summary>
+<summary><strong>Zum Erweitern klicken:</strong> Arbeitsbucharchitektur, 3 klassische technische Fallen, gelöstes Ventilschaft-Beispiel, Formeln und Validierungsregeln (für technische Prüfer)</summary>
 
 ---
 
-### Architektur der Arbeitsmappe
+### Arbeitsbucharchitektur
 
-| Tabellenblatt | Zweck |
-| :--- | :--- |
-| `GUIDE` | Anleitung, Umfang, Versionskontrolle, Haftungsausschluss |
-| `INPUT` | Einziger editierbarer Eingabepunkt mit integrierter Eingabevalidierung |
-| `REFERENCE` | Geschützte Materialdatenbank und DIN 743 Nachschlageparameter |
-| `CALCULATION` | Geschützte Berechnungs-Engine (verhindert versehentliches Überschreiben von Formeln) |
-| `RESULTS` | Dashboard der Sicherheitsfaktoren und automatisierte PASS / FAIL-Bewertung |
-| `REPORT` | Standardisierter, druckfertiger technischer Bericht |
+| Blatt | Edition | Zweck |
+| :--- | :--- | :--- |
+| `GUIDE` | Kostenlos & Pro | Bedienungsanleitung, Geltungsbereich, Versionsverwaltung, Haftungsausschluss |
+| `INPUT` | Kostenlos & Pro | Einzelner bearbeitbarer Eingabepunkt mit integrierter Eingabevalidierung |
+| `REFERENCE` | Kostenlos & Pro | Geschützte Materialdatenbank und DIN-743-Nachschlageparameter |
+| `CALCULATION` | Kostenlos & Pro | Geschützte Berechnungs-Engine (verhindert versehentliches Überschreiben von Formeln) |
+| `RESULTS` | Kostenlos & Pro | Dashboard für Sicherheitsfaktoren und automatisierte BESTANDEN / NICHT BESTANDEN-Bewertung |
+| `REPORT` | Kostenlos | Standardisierte einfache Berechnungszusammenfassung als Ausgabe |
+| `COST OPTIMIZER` | **Nur Pro** | Direktvergleich von 5 Legierungen, Solver für minimalen sicheren Durchmesser und Hervorhebung der günstigsten Wahl |
+| `EXECUTIVE REPORT` | **Nur Pro** | Kundenreifes PDF-Paket mit Deckblatt, Änderungshistorie, Freigabe und automatisch verfassten englischen Schlussfolgerungen |
 
-#### Sauberer gerichteter Datenfluss
+#### Sauberer unidirektionaler Datenfluss
 
 ```text
-GUIDE -> INPUT -> REFERENCE -> CALCULATION -> RESULTS -> REPORT
+GUIDE -> INPUT -> REFERENCE -> CALCULATION -> RESULTS -> REPORT / COST OPTIMIZER & EXECUTIVE REPORT (Pro)
 ```
 
 - Die Eingabevalidierung läuft direkt auf `INPUT`.
-- Alle Ausgaben referenzieren ausschließlich `CALCULATION` – keine kreisförmigen Referenzen erlaubt.
+- Alle Ausgaben referenzieren ausschließlich `CALCULATION`—keine Zirkelbezüge erlaubt.
 
 ---
 
-### Drei Fallen, die selbst erfahrene Maschinenbauingenieure erwischen
+### Drei Fallen, die selbst erfahrene Mechanikingenieure erwischen
 
-#### Falle 1: Direkter Vergleich der Nennspannung mit den Material-Dauerfestigkeitsgrenzen
+#### Falle 1: Direkter Vergleich der Nennspannung mit materialseitigen Dauerfestigkeitsgrenzen
 - **Fehlerhafte Entscheidung:** `$185\text{ MPa} < 210\text{ MPa} \rightarrow \text{PASS}$`
-- **Warum sie scheitert:** Katalog-Dauerfestigkeitsgrenzen müssen für Größe ($K_d$), Oberfläche ($K_F$) und Kerbeffekte ($\beta$) korrigiert werden:
+- **Warum sie versagt:** Katalog-Dauerfestigkeitsgrenzen müssen für Größe ($K_d$), Oberfläche ($K_F$) und Kerbeffekte ($\beta$) korrigiert werden:
 
 $$\sigma_{WK} = \frac{\sigma_W \cdot K_d \cdot K_F}{\beta}$$
 
-- **Korrigiertes Ergebnis:** Die korrigierte Bauteil-Dauerfestigkeitsgrenze fällt auf `$168\text{ MPa}$`. Da `$185\text{ MPa} > 168\text{ MPa}$`, ist das wahre Ergebnis **FAIL**.
+- **Korrigiertes Ergebnis:** Die korrigierte Dauerfestigkeitsgrenze des Bauteils sinkt auf `$168\text{ MPa}$`. Da `$185\text{ MPa} > 168\text{ MPa}$` gilt, lautet das tatsächliche Ergebnis **NICHT BESTANDEN**.
 
 <details>
 <summary>Excel-Formelreferenz</summary>
@@ -228,13 +232,13 @@ $$\sigma_{WK} = \frac{\sigma_W \cdot K_d \cdot K_F}{\beta}$$
 
 </details>
 
-#### Falle 2: Unterschätzung von Geometrie- und Rundungsradius-Effekten
-- **Fehlerhafte Annahme:** Kleine Änderungen an Schulter-Rundungen oder Nuten haben vernachlässigbare Auswirkungen.
-- **Korrigierter Ansatz:** Umwandlung der geometrischen Spannungskonzentration ($\alpha$) in den Ermüdungskerbfaktor ($\beta$) über die Kerbsensitivität ($q$):
+#### Falle 2: Unterschätzung von Geometrie und Radiusübergängen
+- **Fehlerhafte Annahme:** Kleine Änderungen an Absatzradien oder Nuten haben vernachlässigbare Auswirkungen.
+- **Korrigierter Ansatz:** Die geometrische **Spannungsspitze** ($\alpha$) über die **Kerbempfindlichkeit** ($q$) in den Dauerfestigkeits-Kerbfaktor ($\beta$) umrechnen:
 
 $$\beta = 1 + q \cdot (\alpha - 1)$$
 
-- **Ergebnis:** Eine Vergrößerung des Rundungsradius verbessert die Dauerfestigkeitssicherheit oft deutlich kosteneffektiver als ein Wechsel der gesamten Wellenlegierung.
+- **Ergebnis:** Die Vergrößerung eines Radiusübergangs verbessert die Dauerfestigkeit oft deutlich kosteneffizienter als ein Upgrade der gesamten Wellenlegierung.
 
 <details>
 <summary>Excel-Formelreferenz</summary>
@@ -246,12 +250,12 @@ $$\beta = 1 + q \cdot (\alpha - 1)$$
 </details>
 
 #### Falle 3: Getrennte Bewertung von Biegung und Torsion
-- **Fehlerhafte Annahme:** Wenn die Biegesicherheit ($S_b$) und die Torsionssicherheit ($S_t$) jeweils einzeln bestanden werden, ist die Welle sicher.
-- **Korrigierter Ansatz:** Bewertung der kombinierten mehrachsigen Dauerfestigkeitssicherheit:
+- **Fehlerhafte Annahme:** Wenn Biegesicherheit ($S_b$) und Torsionssicherheit ($S_t$) jeweils einzeln bestehen, ist die Welle sicher.
+- **Korrigierter Ansatz:** Kombinierte mehrachsige Dauerfestigkeit bewerten:
 
 $$S = \frac{S_b \cdot S_t}{\sqrt{S_b^2 + S_t^2}}$$
 
-- **Ergebnis:** Zwei einzeln bestandene Lastfälle führen häufig zu einem **kombinierten FAIL** unter gleichzeitiger Belastung.
+- **Ergebnis:** Zwei einzeln bestehende Lastfälle führen bei gleichzeitiger Belastung häufig zu einem **kombinierten NICHT BESTANDEN**.
 
 <details>
 <summary>Excel-Formelreferenz</summary>
@@ -264,44 +268,44 @@ $$S = \frac{S_b \cdot S_t}{\sqrt{S_b^2 + S_t^2}}$$
 
 ---
 
-### Durchgerechnetes Beispielszenario (17-4PH Ventilspindel)
+### Gelöstes Beispielszenario (Ventilschaft 17-4PH)
 
 | Parameter | Wert |
 | :--- | ---: |
 | Material | 17-4PH |
 | Wellendurchmesser ($d$) | `$40\text{ mm}$` |
-| Rundungsradius ($r$) | `$2\text{ mm}$` |
+| Radiusübergang ($r$) | `$2\text{ mm}$` |
 | Biegemoment ($M_b$) | `$450,000\text{ N}\cdot\text{mm}$` |
 | Torsionsmoment ($T$) | `$180,000\text{ N}\cdot\text{mm}$` |
-| Einsatzfaktor ($K_A$) | `$1.25$` |
-| Erforderlicher Sicherheitsfaktor ($S_{\min}$) | `$1.50$` |
+| Betriebsfaktor ($K_A$) | `$1.25$` |
+| Geforderter Sicherheitsfaktor ($S_{\min}$) | `$1.50$` |
 
-**Berechnung von Querschnittswerten & Nennspannungen:**
+**Zwischenberechnungen für Querschnitt und Nennspannung:**
 
 $$W_b = \frac{\pi d^3}{32}, \quad W_p = \frac{\pi d^3}{16}$$
 
 $$\sigma_b = \frac{M_b \cdot K_A}{W_b}, \quad \tau_t = \frac{T \cdot K_A}{W_p}$$
 
-Nach Anwendung von Kerbsensitivität, Geometriekorrekturen, Größeneffekten und Oberflächeneinflussfaktoren:
+Nach Anwendung von Kerbempfindlichkeit, Geometriekorrekturen, Größeneinflüssen und Oberflächeneinflussfaktoren:
 
 - **Berechneter kombinierter Sicherheitsfaktor:** `$S = 1.38$`
 - **Anforderung:** `$S \ge 1.50$`
-- **Ergebnis:** **FAIL** (`$1.38 < 1.50$`)
-- **Umsetzbare Empfehlung:** Wellendurchmesser erhöhen, Rundungsradius vergrößern, aufgebrachte Lasten reduzieren oder die Materialgüte vor der Freigabe zur Fertigung neu bewerten.
+- **Ergebnis:** **NICHT BESTANDEN** (`$1.38 < 1.50$`)
+- **Umsetzbare Empfehlung:** Wellendurchmesser vergrößern, Radiusübergang erweitern, aufgebrachte Lasten reduzieren oder Materialgüte vor der Freigabe für die Fertigung neu bewerten.
 
 ---
 
 ### Referenz der Kernformeln
 
 <details>
-<summary>Querschnittswerte</summary>
+<summary>Querschnittseigenschaften</summary>
 
 ```excel
 Wp = PI()*(d^3)/16
 Wb = PI()*(d^3)/32
 ```
 
-Berechnet Torsions- und Biege-Widerstandsmomente für massivkreisförmige Wellen.
+Berechnet Torsions- und Biegewiderstandsmomente für massive Kreiswellen.
 
 </details>
 
@@ -313,7 +317,7 @@ Sigma_b = (Mb * KA) / Wb
 Tau_t   = (T * KA) / Wp
 ```
 
-Berechnet anwendungsfaktorbereinigte nominale Biege- und Torsionsspannungen.
+Berechnet die um den Anwendungsfaktor korrigierten Nennbiege- und Nenntorsionsspannungen.
 
 </details>
 
@@ -324,7 +328,7 @@ Berechnet anwendungsfaktorbereinigte nominale Biege- und Torsionsspannungen.
 Beta = 1 + q * (Alpha - 1)
 ```
 
-Wandelt die geometrische Spannungskonzentration in die wirksame Ermüdungskerbwirkung um.
+Wandelt die geometrische Spannungsspitze in die wirksame Dauerfestigkeits-Kerbwirkung um.
 
 </details>
 
@@ -347,7 +351,7 @@ Bestimmt die tatsächliche Dauerfestigkeit auf Bauteilebene.
 S = (Sb * St) / SQRT(Sb^2 + St^2)
 ```
 
-Bewertet die endgültige kombinierte Biege- + Torsions-Dauerfestigkeitstragfähigkeit.
+Bewertet die endgültige kombinierte Dauerfestigkeit aus Biegung + Torsion.
 
 </details>
 
@@ -357,15 +361,15 @@ Bewertet die endgültige kombinierte Biege- + Torsions-Dauerfestigkeitstragfähi
 
 | Feld | Validierungsregel | Fehlerverhalten |
 | :--- | :--- | :--- |
-| Projektname | Erforderlich | Verhindert unvollständige Berichterstellung |
-| Material-ID | Muss in der Bibliothek vorhanden sein | Lehnt ungültige Materialeingabe ab |
+| Projektname | Erforderlich | Verhindert die Erstellung eines unvollständigen Berichts |
+| Material-ID | Muss in der Bibliothek vorhanden sein | Weist ungültige Materialeingabe zurück |
 | Durchmesser ($d$) | `$> 0$` | Validierungswarnung |
-| Rundungsradius ($r$) | `$0 < r < d$` | Validierungswarnung |
-| Biegemoment ($M_b$) | `$\ge 0$` | Lehnt negative Eingabe ab |
-| Torsionsmoment ($T$) | `$\ge 0$` | Lehnt negative Eingabe ab |
-| Einsatzfaktor ($K_A$) | `$1.00 - 3.00$` | Verhindert Eingaben außerhalb des Bereichs |
-| Mindest-Sicherheitsfaktor | `$1.20 - 5.00$` | Verhindert Eingaben außerhalb des Bereichs |
-| Referenzdaten | Admin-kontrolliert | Versteckt und geschützt |
+| Radiusübergang ($r$) | `$0 < r < d$` | Validierungswarnung |
+| Biegemoment ($M_b$) | `$\ge 0$` | Weist negative Eingabe zurück |
+| Torsionsmoment ($T$) | `$\ge 0$` | Weist negative Eingabe zurück |
+| Betriebsfaktor ($K_A$) | `$1.00 - 3.00$` | Verhindert Eingabe außerhalb des Bereichs |
+| Minimaler Sicherheitsfaktor | `$1.20 - 5.00$` | Verhindert Eingabe außerhalb des Bereichs |
+| Referenzdaten | Administratorgesteuert | Verborgen und geschützt |
 | Berechnungs-Engine | Schreibgeschützt | Verhindert versehentliches Überschreiben von Formeln |
 
 </details>
@@ -376,4 +380,4 @@ Bewertet die endgültige kombinierte Biege- + Torsions-Dauerfestigkeitstragfähi
 
 Dieses Projekt ist unter der **Apache License 2.0** lizenziert.
 
-Sie dürfen dieses Werk im Einklang mit den Bedingungen der Apache License 2.0 frei nutzen, ändern und verbreiten.
+Sie dürfen dieses Werk gemäß den Bedingungen der Apache License 2.0 frei verwenden, ändern und verbreiten.
