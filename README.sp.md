@@ -1,123 +1,126 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# Herramienta de Cálculo de Ejes DIN 743: Calculadora Gratuita Online de Dimensionamiento de Ejes y Plantilla Excel Automatizada de Verificación de Fatiga
+# Herramienta de Cálculo de Ejes DIN 743: Calculadora Gratuita Online de Dimensionamiento de Ejes y Plantilla Excel Automatizada de Resistencia a la Fatiga
 
-<img width="1920" height="790" alt="DIN 743 Shaft Calculation Tool Preview" src="https://github.com/user-attachments/assets/7488196d-f46b-404a-9ee5-adf83da8c83d" />
+<img width="1920" height="790" alt="Vista previa de la herramienta de cálculo de ejes DIN 743" src="https://github.com/user-attachments/assets/7488196d-f46b-404a-9ee5-adf83da8c83d" />
 
-![Price](https://img.shields.io/badge/Excel%20Template-Free%20%2F%20Pay%20What%20You%20Want-brightgreen.svg)
-![Platform](https://img.shields.io/badge/Platform-Web%20Calculator%20%2B%20Excel%20(.xlsx)-blue.svg)
-![Engineering Standard](https://img.shields.io/badge/Standard-DIN%20743%20Fatigue%20Verification-orange.svg)
-![Automation](https://img.shields.io/badge/Built--In%20Logic-22%20Material%20%26%20Valve%20Rules-teal.svg)
-![License](https://img.shields.io/badge/License-Apache%202.0-lightgrey.svg)
+![Edición gratuita](https://img.shields.io/badge/Free%20Starter%20Edition-%240%20(Web%20%2B%20Excel)-brightgreen.svg)
+![Edición Pro](https://img.shields.io/badge/Pro%20Suite-5--Alloy%20Cost%20Optimizer%20%2B%20Client%20Report-blue.svg)
+![Norma de ingeniería](https://img.shields.io/badge/Standard-DIN%20743%20Fatigue%20Verification-orange.svg)
+![Automatización](https://img.shields.io/badge/Built--In%20Logic-22%20Material%20%26%20Valve%20Rules-teal.svg)
+![Licencia](https://img.shields.io/badge/License-Apache%202.0-lightgrey.svg)
 
-**Obtén resultados de dimensionamiento de ejes y verificación de fatiga según DIN 743, listos para auditoría, en cuestión de minutos, sin memorizar tablas de ingeniería alemanas, sin construir hojas de cálculo frágiles desde cero y sin comprar costoso software de FEA.**
+**Obtenga resultados de dimensionamiento de ejes y verificación de resistencia a la fatiga según DIN 743, listos para auditoría, en minutos—sin memorizar tablas de ingeniería alemanas, sin construir hojas de cálculo frágiles desde cero y sin comprar software FEA costoso.**
 
-La **Herramienta de Cálculo de Ejes DIN 743** es una **herramienta de análisis de resistencia a la fatiga de ejes mecánicos** y una **hoja de cálculo de dimensionamiento de ejes rotativos/vástagos de válvula** plug-and-play, diseñada para ingenieros, diseñadores CAD y responsables de decisiones técnicas que necesitan respuestas rápidas y defendibles en las que puedan confiar durante revisiones de diseño reales y evaluaciones de proveedores.
+La **Herramienta de Cálculo de Ejes DIN 743** es una **herramienta lista para usar para el análisis de la resistencia a la fatiga de ejes mecánicos** y una **hoja de cálculo para el dimensionamiento de ejes rotativos/vástagos de válvula**, creada para ingenieros, diseñadores CAD y responsables técnicos de decisiones que necesitan respuestas rápidas y defendibles en las que pueden confiar en revisiones de diseño reales y evaluaciones de proveedores.
 
-Calcula automáticamente los **factores de seguridad para cargas combinadas de flexión, torsión y axiales**, aplica correcciones de **concentración de tensiones ($K_t$)** y **sensibilidad a la entalla**, y calibra los límites de resistencia de los materiales según **6 clasificaciones de condiciones de operación de válvulas**.
+Calcula automáticamente **factores de seguridad para cargas combinadas de flexión, torsión y axiales**, aplica correcciones del **factor de concentración de tensiones ($K_t$)** y la **sensibilidad a la entalla**, y calibra los límites de resistencia de los materiales según **6 clasificaciones de condiciones de funcionamiento de válvulas**.
 
-**Cero configuración. Cero arrastre de fórmulas. Claridad de ingeniería y comercial instantánea de Aprobado/Rechazado.**
+**Cero configuración. Cero arrastre de fórmulas. Claridad inmediata: PASA / FALLA.**
 
-- Empieza ahora mismo con la **calculadora gratuita en el navegador** para verificaciones rápidas de un solo eje (sin necesidad de registro).
-- Consigue el **Libro de Excel Automatizado completamente desbloqueado (`.xlsx`) de forma Gratuita (Paga lo que quieras — `$0+`)** para activar **22 reglas preprogramadas de coincidencia de materiales y superficies**; solo pega las dimensiones y cargas de tu eje para obtener decisiones de Aprobado/Rechazado por lotes al instante.
+- **Comience gratis en su navegador** para comprobaciones rápidas de un solo eje (sin registro, sin instalación).
+- **Descargue el libro de Excel inicial gratuito (`$0`)** para comprobaciones de fatiga sin conexión, impulsadas por **22 reglas preprogramadas de materiales y funcionamiento de válvulas**.
+- **¿Necesita reducir el coste de la lista de materiales (BOM) de aleaciones y presentar un informe formal al cliente?** La **suite comercial Pro (`$29`)** opcional está disponible en la misma página de descarga y añade un **optimizador de coste de 5 aleaciones (diámetro mínimo seguro)** y un **informe de cálculo ejecutivo con un clic**.
 
-> 🌐 **Pruébalo al instante en tu navegador (Gratis, sin instalación):**
-> [**Abre la Calculadora Gratuita Online de Dimensionamiento de Ejes y Fatiga DIN 743 →**](https://hyvoid.github.io/DIN-743-Shaft-Calculations/)
+> 🌐 **Pruébelo al instante en su navegador (gratis, sin instalación):**
+> [**Inicie la calculadora gratuita online DIN 743 de dimensionamiento de ejes y resistencia a la fatiga ->**](https://hyvoid.github.io/DIN-743-Shaft-Calculations/)
 >
-> 📥 **Consigue el Libro de Excel Automatizado completo (`.xlsx`) — Gratis / Paga lo que quieras (`$0+`):**
-> [**Descarga la Plantilla Excel lista para usar de Fatiga de Ejes DIN 743 y Vástagos de Válvula →**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=din-743-shaft-strength)
+> 📥 **Descargue el libro de Excel automatizado (`.xlsx`) — Edición inicial gratuita (`$0`):**
+> [**Obtenga la plantilla Excel gratuita DIN 743 de resistencia a la fatiga de ejes y vástagos de válvula ->**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=readme_hero&utm_campaign=din743_free_starter)
 
 ---
 
-## Vista Previa en Vivo de la Hoja de Cálculo (Mira Qué Obtienes Antes de Descargar)
+## Vista previa de la hoja de cálculo en vivo (inspeccione antes de descargar)
 
-¿Quieres inspeccionar la estructura, las reglas de materiales integradas y las pestañas de informes listas para auditoría antes de conseguir tu copia gratuita? Explora la estructura del libro directamente en Google Sheets:
+¿Quiere ver la disposición, las reglas de materiales integradas y las pestañas de cálculo estructuradas antes de hacerse con su copia? Explore directamente la vista previa de solo lectura en Google Sheets:
 
-👉 [**Abre la Vista Previa en Vivo de la Hoja de Cálculo en Google Sheets**](https://docs.google.com/spreadsheets/d/1hkUnfBzuRpEWYokyyuTbXEXIKju9FyKF/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
+👉 [**Abrir la vista previa de la hoja de cálculo en vivo en Google Sheets**](https://docs.google.com/spreadsheets/d/1hkUnfBzuRpEWYokyyuTbXEXIKju9FyKF/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
 
-> **Nota de compatibilidad:** La vista previa de Google Sheets puede mostrar ocasionalmente advertencias de `#NAME?` debido a diferencias entre la sintaxis de fórmulas de Google Sheets y Microsoft Excel. Esto afecta solo a la vista previa online: el libro `.xlsx` descargable funciona sin problemas con automatización completa en Microsoft Excel.
-
----
-
-## Para Quién Está Diseñado Este Kit de Herramientas DIN 743 de Dimensionamiento de Ejes y Fatiga
-
-No necesitas un doctorado en metalurgia ni una licencia de simulación de `$10,000` para entrar en una revisión de diseño o una reunión con proveedores con confianza de nivel senior. Este **flujo de trabajo de verificación de ejes plug-and-play** está diseñado para equipos prácticos que necesitan respuestas rápidas y fiables con plazos ajustados:
-
-- **Ingenieros Mecánicos Junior y Diseñadores CAD:** Necesitan una **calculadora de dimensionamiento de diámetros de ejes** lista para usar para verificar ejes escalonados, radios de entalle, ranuras y chaveteros en SolidWorks, Inventor o AutoCAD, convirtiendo días de descifrar las gráficas de DIN 743 Partes 1–3 en una verificación de 5 minutos.
-- **Ingenieros de Válvulas y Especialistas en Dimensionamiento de Actuadores:** Necesitan una **hoja de cálculo dedicada al par del vástago de válvula y la fatiga** precalibrada para **6 clasificaciones de condiciones de operación de válvulas** y aleaciones resistentes a la corrosión (**Acero Inoxidable Martensítico, Super Dúplex, Aleaciones de Níquel, Aleaciones de Titanio y AISI 4340**).
-- **Profesionales de Bombas, Reductores y Equipos Rotativos:** Necesitan una **hoja de cálculo repetible de cálculo de ejes con flexión y torsión combinadas** para verificar límites de resistencia cíclicos, márgenes de límite elástico estático y riesgos de sobrecarga sin reinventar las matemáticas en cada proyecto.
-- **Compradores Técnicos, Ingenieros de Costes y Revisores de QA:** Necesitan una **hoja de decisiones de ingeniería y comercial accesible** para auditar planos de proveedores, detectando ejes con diseño insuficiente antes de fallos en campo e identificando ejes de aleación sobredimensionados innecesariamente antes de que inflen tu BOM.
+> **Nota de compatibilidad:** La vista previa de Google Sheets puede mostrar ocasionalmente advertencias `#NAME?` debido a diferencias de compatibilidad de fórmulas entre Google Sheets y Microsoft Excel. Esto afecta solo a la vista previa en línea—los libros `.xlsx` descargables funcionan sin problemas con automatización nativa completa en **Microsoft Excel Desktop**.
 
 ---
 
-## Puntos de Dolor Comunes en el Dimensionamiento de Ejes frente a Soluciones Automatizadas Instantáneas
+## Para quién está diseñada esta herramienta DIN 743 de dimensionamiento de ejes y resistencia a la fatiga
 
-| Punto de dolor real en el dimensionamiento | Por qué crea riesgo profesional y comercial | Cómo lo resuelve instantáneamente este kit DIN 743 |
+No necesita un doctorado en metalurgia ni una licencia de simulación de `$10,000` para entrar en una revisión de diseño o una reunión de proveedores con la confianza de un ingeniero senior. Este **flujo de trabajo de verificación de ejes listo para usar** está diseñado para equipos prácticos que necesitan respuestas rápidas y fiables bajo plazos ajustados:
+
+- **Ingenieros mecánicos junior y diseñadores CAD:** Necesitan una **calculadora lista para usar de dimensionamiento del diámetro del eje** para verificar ejes escalonados, radii de transición, ranuras y chaveteros en SolidWorks, Inventor o AutoCAD—convirtiendo días de desciframiento de los gráficos de DIN 743 partes 1-3 en una comprobación de 5 minutos.
+- **Ingenieros de válvulas y especialistas en dimensionamiento de accionadores:** Necesitan una **hoja de cálculo dedicada al par de torsión del vástago de válvula y la resistencia a la fatiga**, precalibrada para **6 clasificaciones de condiciones de funcionamiento de válvulas** y aleaciones resistentes a la corrosión (**acero inoxidable martensítico, superdúplex, aleaciones de níquel, aleaciones de titanio y AISI 4340**).
+- **Profesionales de bombas, cajas de cambios y equipos rotativos:** Necesitan una **hoja de cálculo repetible para el cálculo de ejes sometidos a flexión y torsión combinadas** para verificar límites de resistencia cíclica, márgenes de límite de fluencia estático y riesgos de sobrecarga sin reinventar las matemáticas en cada proyecto.
+- **Compradores técnicos, ingenieros de costes y revisores de QA:** Necesitan una **hoja de decisión técnica y comercial** accesible para auditar planos de proveedores—detectando ejes infradimensionados antes de fallos en campo e identificando ejes de aleación sobredimensionados antes de que inflen la BOM.
+
+---
+
+## Puntos de dolor habituales del dimensionamiento de ejes frente a soluciones automatizadas
+
+| Punto de dolor real del dimensionamiento | Por qué crea riesgos profesionales y comerciales | Cómo lo resuelve esta herramienta DIN 743 |
 | :--- | :--- | :--- |
-| **Adivinar los Factores de Seguridad de Fatiga del Eje ($S_f$)** | Las estimaciones aproximadas conducen a revisiones de diseño rechazadas, preguntas incómodas de clientes o grietas de fatiga en campo. | Calcula automáticamente los **factores de seguridad de fatiga dinámica** y de **límite elástico estático** frente a los umbrales de DIN 743 con indicaciones claras de **PASS / FAIL**. |
-| **Datos de aleaciones exóticas difíciles de encontrar** | Las tablas de libro de texto de acero al carbono estándar fallan al dimensionar ejes resistentes a la corrosión o de alta carga. | Reglas integradas para **Acero Inoxidable Martensítico, Super Dúplex, Aleaciones de Níquel, Aleaciones de Titanio y AISI 4340** en **4 tramos de resistencia a la tracción ($R_m$)**. |
-| **Cálculos de cargas multiaxiales propensos a errores** | Combinar a mano momentos flectores, cortantes por torsión y fuerzas axiales facilita que los errores pasen desapercibidos. | Motor integrado de **tensión equivalente de von Mises** que combina cargas alternantes y medias para **flexión, torsión y empuje axial**. |
-| **Efectos de entalla y geometría pasados por alto** | Ignorar hombros de eje, radios de entalle y chaveteros oculta picos de tensión locales que provocan fracturas prematuras. | Cálculo en tiempo real de la **concentración de tensiones geométrica ($K_t$)**, los **factores de entalla por fatiga ($K_f$)** y los **factores de reducción por tamaño ($K_d$)**. |
-| **Comparar la tensión nominal bruta con valores de catálogo** | Omitir la rugosidad superficial y la reducción por severidad de operación sobreestima la capacidad real del eje entre un 30% y un 60%. | Reducción automatizada en **5 estados de acabado superficial $\times$ 4 intervalos de $R_m$**, calibrada para **6 clasificaciones de condiciones de operación de válvulas**. |
-| **Hojas de cálculo frágiles y enlaces de celdas rotos** | Copiar, pegar o arrastrar fórmulas en hojas de Excel antiguas corrompe silenciosamente los cálculos por lotes. | **Arquitectura automatizada de cero arrastre**: pega tus datos de entrada y deja que las **22 reglas de cálculo integradas** se actualicen automáticamente. |
+| **Adivinar los factores de seguridad de fatiga de ejes ($S_f$)** | Las estimaciones aproximadas conducen a revisiones de diseño rechazadas, preguntas incómodas de los clientes o grietas de fatiga en campo. | **Gratis & Pro:** Calcula automáticamente la **fatiga dinámica** y la **seguridad estática del límite de fluencia** frente a los umbrales de DIN 743 con indicadores claros de **PASA / FALLA**. |
+| **Datos de aleaciones exóticas difíciles de encontrar** | Las tablas estándar de acero al carbono fallan en aplicaciones de válvulas/ejes corrosivas o de alta carga. | **Gratis & Pro:** Reglas integradas para **acero inoxidable martensítico, superdúplex, aleaciones de níquel, aleaciones de titanio y AISI 4340** en **4 rangos de resistencia a la tracción ($R_m$)**. |
+| **Matemáticas de cargas multieje propensas a errores** | Combinar manualmente momentos de flexión, cizalla de torsión y fuerzas axiales hace que los errores pasen desapercibidos. | **Gratis & Pro:** Motor integrado de **tensión equivalente de von Mises** que combina cargas alternas y medias para **flexión, torsión y empuje axial**. |
+| **Penalizaciones de entalla, tamaño y superficie pasadas por alto** | Comparar directamente la tensión nominal bruta con los valores de catálogo sobreestima la capacidad real entre un 30% y un 60%. | **Gratis & Pro:** **Concentración de tensiones ($K_t$)**, **factor de entalla ($K_f$)**, **reducción por tamaño ($K_d$)** y **5 estados de superficie $\times$ 4 intervalos de $R_m$** en tiempo real, calibrados para **6 clases de servicio de válvulas**. |
+| **Sobreingeniería ciega (15%-35% de desperdicio en la BOM)** | Comprobar una aleación cada vez conduce a diámetros sobredimensionados o a actualizaciones innecesarias a barras exóticas caras. | **Suite Pro:** **Optimizador de coste de 5 aleaciones en comparación directa** calcula en sentido inverso el **diámetro mínimo seguro** de cada aleación y destaca el ganador conforme de menor coste. |
+| **Pánico a la hoja en blanco del informe y a escribir en inglés** | Tener un número en Excel no basta cuando su jefe o un cliente en el extranjero quiere una presentación PDF formal y firmada. | **Suite Pro:** **Pestaña de informe ejecutivo con un clic** con portada, registro de revisiones, bloque de firma y **conclusiones técnicas formales en inglés redactadas automáticamente**. |
 
 ---
 
-## Elige Tu Flujo de Trabajo: Consulta Manual frente a Calculadora Web Gratuita frente a Libro de Excel Gratuito
+## Comparar ediciones: calculadora web gratuita vs. inicio de Excel gratuito (`$0`) vs. suite Pro de Excel (`$29`)
 
-Tanto la aplicación del navegador como el libro de Excel son de acceso gratuito; elige el formato que se adapte a tu forma de trabajar hoy:
+Comience completamente gratis con la aplicación del navegador o la edición inicial de Excel a `$0`—y pase a **Pro** cuando necesite optimización del coste de la BOM con múltiples aleaciones y entregables listos para el jefe/el cliente:
 
-| Dimensión del flujo de trabajo | Consulta manual DIN 743 / borrador | Calculadora web gratuita online | Libro de Excel automatizado (`.xlsx`) — **Gratis / Paga lo que quieras** |
+| Dimensión del flujo de trabajo | Calculadora web online gratuita (`$0`) | Edición inicial de Excel gratuita (`.xlsx`, `$0`) | Suite comercial Pro de Excel (`.xlsx`, `$29`) |
 | :--- | :--- | :--- | :--- |
-| **Ideal para** | Estudio académico o comprobaciones manuales aproximadas | Verificaciones rápidas de un solo eje en el navegador | **Diseño real, dimensionamiento por lotes, auditorías de proveedores e informes a clientes** |
-| **Cobertura de aleaciones y materiales** | Consulta manual de tablas de libro | Aceros de ingeniería estándar básicos | **22 reglas preprogramadas (Inox. Martensítico, Super Dúplex, Níquel, Titanio, 4340)** |
-| **Matriz de acabado superficial $\times$ $R_m$** | Interpolación manual de gráficas DIN | Entrada de superficie de un solo punto | **Matriz automatizada de coincidencia cruzada de 5 Estados Superficiales $\times$ 4 Rangos de $R_m$** |
-| **Condiciones de operación de válvulas** | Requiere reducción manual personalizada | Solo cargas mecánicas generales | **Precalibrado para 6 Clasificaciones de Condiciones de Operación de Válvulas** |
-| **Mantenimiento de la hoja de cálculo** | Alto riesgo de fórmulas rotas | Se reinicia al recargar el navegador | **100% de actualización automática (sin arrastrar fórmulas ni hacer clic en esquinas de celdas)** |
-| **Entregables y rastro de auditoría** | Notas de borrador no estandarizadas | Solo comprobación rápida en pantalla | **Filas por lotes sin conexión, entradas editables, exportación limpia a PDF lista para auditoría** |
+| **Ideal para** | Comprobaciones rápidas de un solo eje en el navegador | **Verificación diaria de fatiga y dimensionamiento de lotes sin conexión** | **Argumentos de reducción del coste de la BOM y entregables formales a cliente/QA** |
+| **22 reglas integradas de aleaciones y válvulas** | Aceros básicos estándar | **Incluido** (acero inox. martensítico, superdúplex, níquel, titanio, 4340) | **Incluido** (motor completo de 22 reglas) |
+| **Matriz 5 estados de superficie $\times$ 4 $R_m$** | Entrada de un único punto de superficie | **Incluido** (correlación automática) | **Incluido** (correlación automática) |
+| **6 clasificaciones de funcionamiento de válvulas** | Carga mecánica general | **Incluido** (reducción precalibrada) | **Incluido** (reducción precalibrada) |
+| **Entrada por lotes sin arrastrar fórmulas** | Una sola sesión (se reinicia al actualizar) | **Incluido** (filas sin conexión listas para pegar y usar) | **Incluido** (filas sin conexión listas para pegar y usar) |
+| **Optimizador de coste de 5 aleaciones y diámetro mínimo seguro** | No incluido | No incluido | **Incluido** (introduzca el coste/kg -> destaca la aleación segura de menor coste) |
+| **Informe de cálculo ejecutivo con un clic** | No incluido | Impresión de un resumen básico | **Incluido** (portada, registro de revisiones, firma y conclusiones en inglés redactadas automáticamente) |
+| **Precio** | **Gratis (`$0`)** | **Gratis (`$0`)** | **`$29` único (garantía de 30 días)** |
 
 ---
 
-## Pasa de Dimensiones en Bruto a una Decisión Segura en 4 Pasos
+## Pase de dimensiones brutas a una decisión segura en 4 pasos
 
-No necesitas construir fórmulas ni memorizar la notación DIN para producir cálculos limpios y defendibles:
+No necesita escribir fórmulas de Excel ni memorizar la notación DIN para producir cálculos limpios y defendibles:
 
-### Paso 1: Prueba un Caso Rápido de un Solo Eje en el Navegador
-Abre la [**Calculadora Gratuita Online de Ejes DIN 743**](https://hyvoid.github.io/DIN-743-Shaft-Calculations/) e introduce el diámetro de tu eje ($d$), la característica geométrica crítica (radio de entalle, ranura o chavetero) y las cargas para ver cómo la geometría impulsa la concentración de tensiones.
+### Paso 1: Probar un caso rápido de un solo eje en el navegador
+Abra la [**calculadora gratuita online DIN 743 para el cálculo de ejes**](https://hyvoid.github.io/DIN-743-Shaft-Calculations/) e introduzca el diámetro de su eje ($d$), el elemento geométrico crítico (radio de transición, ranura o chavetero) y las cargas para ver cómo la geometría gobierna la concentración de tensiones.
 
-### Paso 2: Ajusta Tu Grado de Material y Acabado Superficial
-Selecciona la aleación de tu eje o vástago de válvula y su estado de mecanizado. El motor evalúa automáticamente cómo la **resistencia a la tracción ($R_m$)**, el **límite elástico ($R_{p0.2}$)** y la **rugosidad superficial ($R_z$)** determinan el límite de resistencia real de tu componente.
+### Paso 2: Emparejar su grado de material y su acabado superficial
+Seleccione la aleación de su eje o vástago de válvula y su estado de mecanizado. El motor evalúa automáticamente cómo la **resistencia a la tracción ($R_m$)**, el **límite de fluencia ($R_{p0.2}$)** y la **rugosidad superficial ($R_z$)** determinan el límite de resistencia real de su componente.
 
-### Paso 3: Aplica Cargas Combinadas y Severidad de Servicio
-Introduce tu **momento flector**, **par de torsión** y **empuje axial** de operación, y luego selecciona la severidad de servicio para obtener retroalimentación inmediata de **PASS / FAIL** según los criterios de DIN 743.
+### Paso 3: Aplicar cargas combinadas y severidad de servicio
+Introduzca su **momento de flexión**, su **par de torsión** y su **empuje axial** durante el funcionamiento, y elija la severidad de servicio para obtener una retroalimentación inmediata de **PASA / FALLA** frente a los criterios de DIN 743.
 
-### Paso 4: Escala a Proyectos Reales con el Libro de Excel Automatizado Gratuito
-¿Listo para guardar tus cálculos, ejecutar varias opciones de diseño en paralelo o exportar un informe listo para auditoría? Consigue el [**Libro de Excel Automatizado de Cálculo de Ejes y Válvulas DIN 743 (Gratis / Paga lo que quieras)**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=din-743-shaft-strength).
+### Paso 4: Trasladar su flujo de trabajo a Excel — inicio gratuito (`$0`) o suite Pro (`$29`)
+¿Listo para guardar sus cálculos, ejecutar comprobaciones por lotes sin conexión en aleaciones de servicio severo o presentar un paquete de cálculo optimizado en coste? Tome el libro de Excel en nuestra página de producto oficial:
 
-<img width="1920" height="790" alt="Automated DIN 743 Excel Dashboard Preview" src="https://github.com/user-attachments/assets/9ffa110b-aa4a-4650-bfe3-ddd5105abfec" />
+<img width="1920" height="790" alt="Vista previa del panel de control Excel automatizado DIN 743" src="https://github.com/user-attachments/assets/9ffa110b-aa4a-4650-bfe3-ddd5105abfec" />
 
-- **Lógica de Nivel Senior, Operación Fácil para Principiantes:** La compleja teoría de fatiga de DIN 743 y las comprobaciones de riesgo comercial vienen preempaquetadas en **22 reglas de coincidencia automatizadas**, para que obtengas resultados fiables desde el primer día.
-- **Diseñado para Materiales Industriales de Servicio Severo:** Cubre **Acero Inoxidable Martensítico, Acero Inoxidable Super Dúplex, Aleaciones de Níquel, Aleaciones de Titanio y AISI 4340**, con referencias cruzadas en **5 estados de acabado superficial $\times$ 4 tramos de $R_m$** y **6 clasificaciones de condiciones de operación de válvulas**.
-- **Automatización Real de Pegar y Listo:** Sin arrastrar esquinas de celdas, sin BUSCARV rotos, sin macros que depurar. Descarga el archivo `.xlsx`, pega tus datos dimensionales y de carga en las columnas de entrada y genera de inmediato informes limpios de ingeniería y comerciales de PASS/FAIL.
+- **Edición inicial gratuita (`$0`):** Le da el **motor automatizado DIN 743 completo de 22 reglas**, que cubre el **acero inoxidable martensítico, el superdúplex, las aleaciones de níquel, las aleaciones de titanio y el AISI 4340** en **5 estados de acabado superficial $\times$ 4 rangos de $R_m$** y **6 clasificaciones de funcionamiento de válvulas**. Pegue sus filas de dimensiones y cargas—cero arrastre de fórmulas, verificación técnica inmediata de PASA/FALLA.
+- **Suite comercial Pro (`$29`):** Añade el **optimizador de coste de 5 aleaciones en comparación directa** (que resuelve automáticamente en sentido inverso el diámetro mínimo seguro de cada aleación usando sus precios de material por kg) y la **pestaña de informe de cálculo ejecutivo con un clic** (portada, registro de revisiones, bloque de firma y frases de conclusión formales en inglés controladas dinámicamente por `IF`, listas para exportar a PDF).
 
-<img width="1920" height="790" alt="22 Pre-Programmed Material and Valve Rules Preview" src="https://github.com/user-attachments/assets/b30e51ae-fade-4f83-8869-7de538238ee4" />
+<img width="1920" height="790" alt="Vista previa de 22 reglas preprogramadas de materiales y válvulas" src="https://github.com/user-attachments/assets/b30e51ae-fade-4f83-8869-7de538238ee4" />
 
-👉 [**Consigue el Libro de Excel Automatizado DIN 743 (Gratis / Paga lo que quieras — `$0+`) →**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=din-743-shaft-strength)
+- 📥 [**Descargar la edición inicial de Excel gratuita (`$0`) ->**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=readme_step4_free&utm_campaign=din743_free_starter)
+- 🚀 [**¿Necesita optimización de coste de 5 aleaciones e informes en inglés listos para el cliente? Seleccione la suite Pro (`$29`) en la misma página ->**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=readme_step4_pro&utm_campaign=din743_pro_suite)
 
 ---
 
-## La Lógica Comercial: Por Qué DIN 743 Protege Tu Reputación y Tu Margen
+## La lógica comercial: resolver a la vez el riesgo de seguridad y la fuga de margen
 
-Sobre el papel, el cálculo de ejes parece pura mecánica. En el trabajo real, **la verificación según DIN 743 es un escudo de decisiones comerciales**. La mayoría de los fallos costosos no ocurren porque alguien olvidara las matemáticas básicas; ocurren porque los equipos confían en notas dispersas o atajos no calibrados que ocultan dos puntos ciegos caros:
+Sobre el papel, el cálculo del eje parece mecánica pura. Sobre el terreno, **la verificación DIN 743 protege tanto su credibilidad técnica como la rentabilidad de su proyecto**. La mayoría de los errores de diseño costosos caen en dos puntos ciegos distintos—así abordan cada uno nuestras ediciones gratuita y Pro:
 
-### Punto Ciego 1: La Trampa de la "Tensión Nominal" (Fallos en Campo y Retrabajos Costosos)
-Un atajo habitual es comparar la **tensión nominal** bruta directamente con el límite de fatiga o de fluencia del catálogo del material.
-- **La realidad de ingeniería:** Los chaveteros, los hombros escalonados, los diámetros de eje mayores, la rugosidad de superficies mecanizadas y los ciclos de servicio exigentes de las válvulas reducen habitualmente la capacidad real de fatiga de un componente entre un **30% y un 60%**.
-- **El impacto comercial:** Un eje que parece "seguro" en una comprobación simplificada puede fracturarse tras unos pocos miles de ciclos en servicio, provocando paradas no planificadas, reclamaciones de garantía y pérdida de confianza del cliente.
+### Punto ciego 1: La trampa de la "tensión nominal" — *resuelta en la edición inicial gratuita (`$0`)*
+Un atajo habitual consiste en comparar directamente la **tensión nominal** bruta con el límite de fatiga o de fluencia de un catálogo de materiales.
+- **La realidad técnica:** Los chaveteros, los escalones de hombro, los diámetros de eje mayores, la rugosidad superficial mecanizada y los ciclos severos de funcionamiento de válvulas reducen de forma rutinaria la capacidad real de fatiga de un componente entre un **30% y un 60%**.
+- **El impacto comercial:** Un eje que parece "seguro" en una comprobación simplificada puede fracturarse en servicio tras unos pocos miles de ciclos—provocando paradas no planificadas, reclamaciones de garantía y auditorías de QA fallidas.
 
-#### Ejemplo Rápido: Comprobación Nominal Bruta frente a Comprobación Automatizada DIN 743
-- **Comprobación nominal ingenua:** Tensión de flexión nominal de `$185\text{ MPa}$` frente al límite de fatiga del material en catálogo de `$210\text{ MPa}$` $\rightarrow$ parece **PASS**.
-- **Comprobación automatizada DIN 743:** Tras aplicar sensibilidad a la entalla, reducción por tamaño, **rugosidad superficial de 5 estados** y **factores de servicio de válvula de 6 clases**, el límite de resistencia admisible real baja a `$168\text{ MPa}$`.
+#### Ejemplo rápido: comprobación nominal bruta frente a comprobación automatizada DIN 743
+- **Comprobación nominal ingenua:** Tensión de flexión nominal `$185\text{ MPa}$` frente al límite de fatiga del material en catálogo `$210\text{ MPa}$` $\rightarrow$ parece **PASA**.
+- **Comprobación automatizada DIN 743 (gratis & Pro):** Tras aplicar la sensibilidad a la entalla, la reducción por tamaño, la **rugosidad superficial de 5 estados** y los **factores de servicio de válvulas de 6 clases**, el límite de resistencia admisible real cae a `$168\text{ MPa}$`.
 
 ```text
 Naive Check:
@@ -127,100 +130,101 @@ DIN 743 Corrected Check:
 185 MPa > 168 MPa  ->  FAIL (Catch & Fix Before Manufacturing)
 ```
 
-### Punto Ciego 2: Sobrediseño a Ciegas (Ofertas Sobrepreciosas y Márgenes Erodados)
-Cuando ingenieros o compradores no están seguros de cómo se comporta una aleación en rangos específicos de $R_m$ o clases de operación, rellenan los diseños con "márgenes de miedo" arbitrarios: sobredimensionan el diámetro del eje o saltan prematuramente del **Acero Inoxidable Martensítico / 4340** a **Aleaciones de Níquel o Titanio** ultracostosas.
-- **La realidad de ingeniería:** Aumentar el diámetro del eje solo un 20% incrementa el peso de la barra en más de un 40% y obliga a usar actuadores, rodamientos y carcasas más grandes y caros.
-- **El impacto comercial:** Los costes de BOM inflados pierden licitaciones competitivas o erosionan silenciosamente entre un 15% y un 35% de tu margen bruto.
+### Punto ciego 2: Sobreingeniería ciega y fricción del informe — *resuelta automáticamente en la suite Pro (`$29`)*
+Una vez que el diseño supera las comprobaciones básicas de resistencia, dos cuellos de botella en el entorno de trabajo siguen costando a los ingenieros margen y horas:
 
-### Cómo Te Ayuda Este Libro Gratuito a Ganar por Doble Vía
-1. **Defiende Tus Márgenes de Seguridad:** Aplica automáticamente las reducciones de DIN 743 en **5 estados superficiales $\times$ 4 intervalos de $R_m$** y **6 clases de servicio de válvulas** para que los diseños riesgosos nunca lleguen a producción.
-2. **Optimiza el Coste del Material en Segundos:** Compara **Inox. Martensítico, Super Dúplex, Níquel, Titanio y 4340** lado a lado para elegir el material conforme más rentable y el diámetro de seguridad mínimo, aportando valor comercial inmediato a tu equipo.
-
----
-
-## Sobre Theseus Workshop — Kits de Herramientas de Decisión Plug-and-Play
-
-Este libro de DIN 743 es nuestro kit de inicio gratuito para la comunidad de **Theseus Workshop**.
-
-Diseñamos plantillas de Excel ligeras y listas para usar y calculadoras de decisión para flujos de trabajo reales de ingeniería, construcción y negocios industriales, creadas específicamente para profesionales que quieren **estructura de nivel senior, resultados rápidos y cero exceso de software** sin pasar semanas construyendo modelos desde cero.
-
-> **Nuestro principio de diseño fundamental:** Colocar las reglas del sector correctas, las validaciones y los resultados de decisión en un único espacio de trabajo limpio, para que puedas tomar decisiones técnicas y comerciales de alto riesgo con confianza en cuestión de minutos.
-
-- 📥 **Consigue Este Kit Gratuito (`$0+` Paga lo que quieras):** [**Descarga el Libro de Excel Automatizado de Ejes y Válvulas DIN 743**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=din-743-shaft-strength)
-- 🧰 **¿Necesitas Más Kits de Decisión Comerciales y de Ingeniería Listos para Usar?** Si esta plantilla gratuita te ahorra horas hoy, explora nuestra biblioteca completa de hojas de cálculo plug-and-play para **estimación de costes, control de proyectos, mediciones de BOQ y análisis de TCO industrial** en [**TheseusWorkshop.com**](https://www.theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20about%20section&utm_content=din-743-shaft-strength).
+1. **Sobregasto de BOM del 15% al 35%:** Cuando los equipos no saben cómo se comportan las distintas aleaciones en los rangos de resistencia a la tracción, añaden "márgenes de miedo" arbitrarios—sobredimensionando el diámetro del eje (aumentando el peso de la barra en más del 40%) o saltando prematuramente del **17-4PH / AISI 4340** a **Inconel 718 o titanio** extremadamente caros.
+   - **Cómo lo resuelve Pro:** Introduzca precios por kg de hasta **5 aleaciones candidatas** una al lado de otra. El **optimizador de coste** resuelve automáticamente en sentido inverso el **diámetro mínimo seguro** de cada aleación y destaca la única opción **segura y de menor coste por eje**—con cifras concretas para decirlas a su jefe o al equipo de compras: *"Hemos cumplido los criterios de seguridad de DIN 743 y reducido el coste del material por vástago en un 22%."*
+2. **Estrés de la hoja en blanco del informe:** Un factor de seguridad calculado en una celda de hoja de cálculo no se convierte automáticamente en un documento profesional que pueda enviar por correo a un jefe o a un cliente en el extranjero.
+   - **Cómo lo resuelve Pro:** La **pestaña de informe ejecutivo** genera un paquete listo para imprimir en PDF con portada, registro de revisiones, bloque de firma del revisor y **conclusiones técnicas formales en inglés redactadas automáticamente** (por ejemplo, cuando `$S_f = 1.38 < 1.50$`, produce automáticamente: *"FAIL: Current design does not meet target safety factor. Recommended action: increase fillet radius or upgrade material grade before manufacturing release."*).
 
 ---
 
-## Explora Otros Kits de Herramientas de Decisión de Esta Serie
+## Sobre Theseus Workshop — Herramientas de decisión listas para usar
 
-¿Buscas la misma estructura de pegar y listo en otros flujos de trabajo comerciales y de ingeniería? Echa un vistazo a nuestros repositorios complementarios:
+Esta herramienta DIN 743 ha sido creada por **Theseus Workshop**.
 
-- **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — *¿Cuánto costará este alcance de construcción bajo los supuestos actuales?* Estandariza la estimación de licitaciones y convierte las estimaciones completas en bibliotecas de costes reutilizables.
-- **[aia-construction-cost-tracker-excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — *¿Cómo se comparan las estimaciones y los costes registrados durante la entrega?* Registra costes estimados frente a reales usando estructuras estándar AIA.
-- **[construction-project-management-excel](https://github.com/HyVoid/construction-project-management-excel)** — *¿Cuál es nuestra posición financiera real del proyecto tras órdenes de cambio y facturación?* Integra presupuestos, órdenes de cambio, facturación por avance y flujo de caja en un único marco de control.
-- **[industrial-energy-tco-calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** — *¿Qué opción energética ofrece el menor Coste Total de Propiedad real?* Compara fuentes de energía industrial normalizando coste de combustible, eficiencia, capex y costes de ciclo de vida.
-- **[residential-boq-template](https://github.com/HyVoid/residential-boq-template)** — *¿Cuánto costará este proyecto residencial y qué divisiones se desvían del presupuesto?* Estima costes a partir de mediciones de BOQ mientras registras los presupuestos aprobados frente al gasto real.
-- **[tunnel-cost-estimator-boq-excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — *¿Cuánto costará este túnel de perforación y voladura bajo el ciclo supuesto?* Estima excavación, perforación, voladura, sostenimiento, equipos y mano de obra en un BOQ estructurado.
-- **[Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — *¿Puedo rastrear cada número de la licitación de cimentaciones hasta dimensiones medidas?* Automatiza volúmenes de hormigón, encofrados, movimiento de tierras, planos de doblado de barras (BBS) y precios de BOQ.
+Diseñamos plantillas de Excel ligeras y listas para usar y calculadoras de decisión para flujos de trabajo reales de ingeniería, construcción y negocio industrial—específicamente para profesionales que quieren **estructura de nivel senior, resultados rápidos y cero software inflado** sin pasar semanas construyendo modelos desde cero.
 
-👉 [**Explora Todos los Kits de Herramientas Listos para Usar en TheseusWorkshop.com**](https://www.theseusworkshop.com/)
+> **Nuestro principio de diseño esencial:** Reúna las reglas sectoriales correctas, las validaciones y las salidas de decisión en un único espacio de trabajo limpio—para que pueda tomar decisiones técnicas y comerciales de alto impacto con confianza en cuestión de minutos.
+
+- 📥 **Empezar gratis (`$0`) o actualizar a Pro (`$29`):** [**Obtener la herramienta Excel DIN 743 de ejes y válvulas en Theseus Workshop**](https://www.theseusworkshop.com/l/zjyuhp?utm_source=github&utm_medium=readme_about&utm_campaign=din743_dual_tier)
+- 🧰 **Explorar más herramientas de decisión comerciales y técnicas:** Explore nuestra biblioteca completa de hojas de cálculo listas para usar para **estimación de costes, control de proyectos, medición de cantidades BOQ y análisis de TCO industrial** en [**TheseusWorkshop.com**](https://www.theseusworkshop.com?utm_source=github&utm_medium=readme_about_store&utm_campaign=store_discovery).
 
 ---
 
-## Preguntas, Comentarios y Novedades del Producto
+## Explore otras herramientas de decisión de esta serie
 
-Mejoramos activamente este kit basándonos en flujos de trabajo reales de dimensionamiento de ejes DIN 743, fatiga de cargas combinadas y materiales/entallas:
+¿Busca la misma estructura de pegar-y-listo para otros flujos comerciales y técnicos? Eche un vistazo a nuestros repositorios complementarios:
 
-- **Preguntas y adecuación al flujo de trabajo:** [Pregunta sobre geometría de ejes, casos de carga, entradas de flexión/torsión/axial, reglas de materiales, sensibilidad a la entalla o clasificaciones de operación](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas y solicitudes de funciones:** [Sugiere nuevas geometrías de eje, registros de aleaciones, casos de operación o vistas de informes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Informe de error técnico:** [Envía un issue mediante el formulario de informes de errores de DIN-743-Shaft-Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations/issues/new?template=bug-report.yml)
-- **Notas de versión y novedades:** [Sigue los registros de mantenimiento y mejoras](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+- **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — *¿Qué costará este alcance de construcción bajo las suposiciones actuales?* Estandarice la estimación de licitaciones y convierta las estimaciones terminadas en bibliotecas de coste reutilizables.
+- **[aia-construction-cost-tracker-excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — *¿Cómo se comparan las estimaciones y los costes registrados a lo largo de la ejecución?* Registre los costes estimados frente a los reales utilizando estructuras del estándar AIA.
+- **[construction-project-management-excel](https://github.com/HyVoid/construction-project-management-excel)** — *¿Cuál es nuestra posición financiera real tras órdenes de cambio y facturación?* Integre presupuestos, órdenes de cambio, facturación por hitos y flujo de caja en un marco de control único.
+- **[industrial-energy-tco-calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** — *¿Qué opción energética ofrece el Coste Total de Propiedad real más bajo?* Compare fuentes de energía industrial normalizando el coste del combustible, la eficiencia, el CAPEX y los costes del ciclo de vida.
+- **[residential-boq-template](https://github.com/HyVoid/residential-boq-template)** — *¿Qué costará este proyecto residencial y qué partidas se desvían del presupuesto?* Estime costes a partir de mediciones BOQ mientras hace seguimiento de los presupuestos aprobados frente al gasto real.
+- **[tunnel-cost-estimator-boq-excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — *¿Qué costará este proyecto de túnel con perforación y voladura bajo el ciclo supuesto?* Estime excavación, perforación, voladura, sostenimiento, equipo y mano de obra en una BOQ estructurada.
+- **[Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — *¿Puedo rastrear cada cifra de una oferta de cimentación hasta dimensiones medidas?* Automatice volúmenes de hormigón, encofrados, movimientos de tierra, listas de doblado de armados (BBS) y precios BOQ.
 
-> **Nota de privacidad y reproducibilidad:** Por favor, no publiques planos confidenciales de clientes, archivos CAD propietarios, informes de proveedores ni especificaciones de producto no publicadas en hilos públicos. Comparte geometría simplificada y valores de carga sintéticos con el ejemplo reproducible más pequeño (nombre de la hoja de trabajo, celda de entrada, resultado esperado frente al real), e indica si el problema ocurrió en la aplicación del navegador, en la vista previa de Google Sheets o en el libro de Excel. Las discusiones públicas no constituyen una revisión formal de diseño de ingeniería con sello.
+👉 [**Ver todas las herramientas listas para usar en TheseusWorkshop.com**](https://www.theseusworkshop.com/)
 
 ---
 
-## Detalles Técnicos y Arquitectura de Cálculo
+## Preguntas, comentarios y actualizaciones del producto
+
+Mejoramos activamente esta herramienta basándonos en flujos de trabajo reales de dimensionamiento de ejes DIN 743, fatiga bajo cargas combinadas y procesos de materiales/entallas:
+
+- **Preguntas y adecuación al flujo de trabajo:** [Consulte sobre geometría del eje, casos de carga, entradas de flexión/torsión/axiales, reglas de materiales, sensibilidad a la entalla o clasificaciones de funcionamiento](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas y solicitudes de funciones:** [Sugiera nuevas geometrías de eje, registros de aleaciones, casos de funcionamiento o vistas de informe](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Informar de un error técnico:** [Enviar una incidencia a través del formulario de informe de errores de DIN-743-Shaft-Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations/issues/new?template=bug-report.yml)
+- **Notas de versión y actualizaciones:** [Siga los registros de mantenimiento y mejora](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+
+> **Nota de privacidad y reproducibilidad:** No publique planos confidenciales de clientes, archivos CAD propios, informes de proveedores ni especificaciones de producto no publicadas en hilos públicos. Comparta una geometría simplificada y valores de carga sintéticos con el ejemplo reproducible más reducido (nombre de la hoja de cálculo, celda de entrada, resultado esperado frente al real) e indique si el problema ocurrió en la aplicación del navegador, la vista previa de Google Sheets, el libro inicial gratuito o el libro de la suite Pro. Las discusiones públicas no constituyen una revisión de diseño técnico formal y con sello.
+
+---
+
+## Detalles técnicos y arquitectura de cálculo
 
 <details>
-<summary><strong>Haz clic para expandir:</strong> Arquitectura del libro, 3 trampas clásicas de ingeniería, Ejemplo resuelto de vástago de válvula, Fórmulas y reglas de validación (Para revisores técnicos)</summary>
+<summary><strong>Haga clic para expandir:</strong> Arquitectura del libro de cálculo, 3 trampas técnicas clásicas, ejemplo resuelto de vástago de válvula, fórmulas y reglas de validación (para revisores técnicos)</summary>
 
 ---
 
-### Arquitectura del Libro
+### Arquitectura del libro de cálculo
 
-| Hoja | Propósito |
-| :--- | :--- |
-| `GUIDE` | Instrucciones de uso, alcance, control de versiones, aviso legal |
-| `INPUT` | Punto de entrada único editable con validación de datos integrada |
-| `REFERENCE` | Base de datos de materiales protegida y parámetros de consulta DIN 743 |
-| `CALCULATION` | Motor de cálculo protegido (evita sobrescribir fórmulas accidentalmente) |
-| `RESULTS` | Panel de factores de seguridad y evaluación automatizada de PASS / FAIL |
-| `REPORT` | Salida de informes de ingeniería estandarizada y lista para imprimir |
+| Hoja | Edición | Propósito |
+| :--- | :--- | :--- |
+| `GUIDE` | Gratis & Pro | Instrucciones de uso, alcance, control de versiones, descargo de responsabilidad |
+| `INPUT` | Gratis & Pro | Único punto de entrada editable con validación integrada de entradas |
+| `REFERENCE` | Gratis & Pro | Base de datos de materiales protegida y parámetros de consulta DIN 743 |
+| `CALCULATION` | Gratis & Pro | Motor de cálculo protegido (evita sobrescribir fórmulas por accidente) |
+| `RESULTS` | Gratis & Pro | Panel de factores de seguridad y evaluación automatizada PASA / FALLA |
+| `REPORT` | Gratis | Salida estandarizada de un resumen básico del cálculo |
+| `COST OPTIMIZER` | **Solo Pro** | Comparación de 5 aleaciones una al lado de otra, solucionador del diámetro mínimo seguro y resaltado del menor coste |
+| `EXECUTIVE REPORT` | **Solo Pro** | Paquete PDF listo para el cliente con portada, registro de revisiones, firma y conclusiones en inglés redactadas automáticamente |
 
-#### Flujo de Datos Unidireccional Limpio
+#### Flujo de datos unidireccional y limpio
 
 ```text
-GUIDE -> INPUT -> REFERENCE -> CALCULATION -> RESULTS -> REPORT
+GUIDE -> INPUT -> REFERENCE -> CALCULATION -> RESULTS -> REPORT / COST OPTIMIZER & EXECUTIVE REPORT (Pro)
 ```
 
-- La validación de datos se ejecuta directamente en `INPUT`.
-- Todas las salidas hacen referencia exclusivamente a `CALCULATION`: no se permiten referencias circulares.
+- La validación de entradas se ejecuta directamente en `INPUT`.
+- Todas las salidas hacen referencia exclusivamente a `CALCULATION`—no se permiten referencias circulares.
 
 ---
 
-### Tres Trampas que Atrapan Incluso a Ingenieros Mecánicos Experimentados
+### Tres trampas que atrapan incluso a ingenieros mecánicos experimentados
 
-#### Trampa 1: Comparar la Tensión Nominal Directamente con los Límites de Fatiga del Material
+#### Trampa 1: Comparar la tensión nominal directamente con los límites de fatiga de los materiales
 - **Decisión errónea:** `$185\text{ MPa} < 210\text{ MPa} \rightarrow \text{PASS}$`
-- **Por qué falla:** Los límites de resistencia del catálogo deben corregirse por tamaño ($K_d$), superficie ($K_F$) y efectos de entalla ($\beta$):
+- **Por qué falla:** Los límites de resistencia de catálogo deben corregirse por tamaño ($K_d$), superficie ($K_F$) y efectos de entalla ($\beta$):
 
 $$\sigma_{WK} = \frac{\sigma_W \cdot K_d \cdot K_F}{\beta}$$
 
-- **Resultado corregido:** El límite de resistencia corregido del componente baja a `$168\text{ MPa}$`. Dado que `$185\text{ MPa} > 168\text{ MPa}$`, el resultado real es **FAIL**.
+- **Resultado corregido:** El límite de resistencia corregido del componente cae a `$168\text{ MPa}$`. Dado que `$185\text{ MPa} > 168\text{ MPa}$`, el resultado real es **FALLA**.
 
 <details>
-<summary>Referencia de Fórmulas de Excel</summary>
+<summary>Referencia de la fórmula de Excel</summary>
 
 ```excel
 =(Sigma_W * Kd * KF) / Beta
@@ -228,16 +232,16 @@ $$\sigma_{WK} = \frac{\sigma_W \cdot K_d \cdot K_F}{\beta}$$
 
 </details>
 
-#### Trampa 2: Subestimar los Efectos de la Geometría y del Radio de Entalle
-- **Suposición errónea:** Los pequeños cambios en los entalles de hombros o ranuras tienen un impacto insignificante.
-- **Enfoque corregido:** Convertir la concentración de tensiones geométrica ($\alpha$) en factor de entalla por fatiga ($\beta$) mediante la sensibilidad a la entalla ($q$):
+#### Trampa 2: Subestimar los efectos de la geometría y del radio de transición
+- **Suposición errónea:** Los pequeños cambios en los radios de hombro o las ranuras tienen un impacto insignificante.
+- **Enfoque corregido:** Convertir la **concentración de tensiones** geométrica ($\alpha$) en el factor de entalla de fatiga ($\beta$) mediante la **sensibilidad a la entalla** ($q$):
 
 $$\beta = 1 + q \cdot (\alpha - 1)$$
 
-- **Resultado:** Aumentar el radio de entalle suele mejorar la seguridad frente a la fatiga de forma mucho más rentable que actualizar la aleación de todo el eje.
+- **Resultado:** Aumentar un radio de transición mejora a menudo la seguridad de fatiga con una rentabilidad mucho mayor que actualizar la aleación de todo el eje.
 
 <details>
-<summary>Referencia de Fórmulas de Excel</summary>
+<summary>Referencia de la fórmula de Excel</summary>
 
 ```excel
 =1 + q*(Alpha - 1)
@@ -245,16 +249,16 @@ $$\beta = 1 + q \cdot (\alpha - 1)$$
 
 </details>
 
-#### Trampa 3: Evaluar Flexión y Torsión de Forma Independiente
-- **Suposición errónea:** Si la seguridad a flexión ($S_b$) y la seguridad a torsión ($S_t$) pasan cada una por separado, el eje es seguro.
-- **Enfoque corregido:** Evaluar la seguridad de fatiga combinada multiaxial:
+#### Trampa 3: Evaluar flexión y torsión por separado
+- **Suposición errónea:** Si la seguridad a flexión ($S_b$) y la seguridad a torsión ($S_t$) pasan individualmente, el eje es seguro.
+- **Enfoque corregido:** Evaluar la seguridad de fatiga combinada multieje:
 
 $$S = \frac{S_b \cdot S_t}{\sqrt{S_b^2 + S_t^2}}$$
 
-- **Resultado:** Dos casos de carga que pasan individualmente a menudo resultan en un **FAIL combinado** bajo carga simultánea.
+- **Resultado:** Dos casos de carga que pasan por separado dan lugar con frecuencia a un **FALLA combinado** bajo carga simultánea.
 
 <details>
-<summary>Referencia de Fórmulas de Excel</summary>
+<summary>Referencia de la fórmula de Excel</summary>
 
 ```excel
 =(Sb * St) / SQRT(Sb^2 + St^2)
@@ -264,49 +268,49 @@ $$S = \frac{S_b \cdot S_t}{\sqrt{S_b^2 + S_t^2}}$$
 
 ---
 
-### Escenario de Ejemplo Resuelto (Vástago de Válvula 17-4PH)
+### Escenario de ejemplo resuelto (vástago de válvula 17-4PH)
 
 | Parámetro | Valor |
 | :--- | ---: |
 | Material | 17-4PH |
 | Diámetro del eje ($d$) | `$40\text{ mm}$` |
-| Radio de entalle ($r$) | `$2\text{ mm}$` |
-| Momento flector ($M_b$) | `$450,000\text{ N}\cdot\text{mm}$` |
+| Radio de transición ($r$) | `$2\text{ mm}$` |
+| Momento de flexión ($M_b$) | `$450,000\text{ N}\cdot\text{mm}$` |
 | Par de torsión ($T$) | `$180,000\text{ N}\cdot\text{mm}$` |
 | Factor de servicio ($K_A$) | `$1.25$` |
 | Factor de seguridad requerido ($S_{\min}$) | `$1.50$` |
 
-**Cálculos intermedios de sección y tensión nominal:**
+**Cálculos intermedios de la sección y la tensión nominal:**
 
 $$W_b = \frac{\pi d^3}{32}, \quad W_p = \frac{\pi d^3}{16}$$
 
 $$\sigma_b = \frac{M_b \cdot K_A}{W_b}, \quad \tau_t = \frac{T \cdot K_A}{W_p}$$
 
-Tras aplicar la sensibilidad a la entalla, las correcciones geométricas, los efectos de tamaño y los factores de influencia superficial:
+Tras aplicar la sensibilidad a la entalla, las correcciones geométricas, los efectos de tamaño y los factores de influencia de la superficie:
 
 - **Factor de seguridad combinado calculado:** `$S = 1.38$`
 - **Requisito:** `$S \ge 1.50$`
-- **Resultado:** **FAIL** (`$1.38 < 1.50$`)
-- **Recomendación accionable:** Aumenta el diámetro del eje, amplía el radio de entalle, reduce las cargas aplicadas o reevalúa el grado del material antes de liberarlo a fabricación.
+- **Resultado:** **FALLA** (`$1.38 < 1.50$`)
+- **Recomendación accionable:** Aumentar el diámetro del eje, ampliar el radio de transición, reducir las cargas aplicadas o reevaluar el grado del material antes de liberar para fabricación.
 
 ---
 
-### Referencia de Fórmulas Fundamentales
+### Referencia de fórmulas esenciales
 
 <details>
-<summary>Propiedades de Sección</summary>
+<summary>Propiedades de la sección</summary>
 
 ```excel
 Wp = PI()*(d^3)/16
 Wb = PI()*(d^3)/32
 ```
 
-Calcula los módulos de sección a torsión y a flexión para ejes circulares macizos.
+Calcula los módulos de sección a torsión y flexión para ejes circulares macizos.
 
 </details>
 
 <details>
-<summary>Tensión Nominal</summary>
+<summary>Tensión nominal</summary>
 
 ```excel
 Sigma_b = (Mb * KA) / Wb
@@ -318,55 +322,55 @@ Calcula las tensiones nominales de flexión y torsión ajustadas por el factor d
 </details>
 
 <details>
-<summary>Efectos de Entalla</summary>
+<summary>Efectos de entalla</summary>
 
 ```excel
 Beta = 1 + q * (Alpha - 1)
 ```
 
-Convierte la concentración de tensiones geométrica en un impacto efectivo de entalla por fatiga.
+Convierte la concentración de tensiones geométrica en el impacto efectivo de la entalla de fatiga.
 
 </details>
 
 <details>
-<summary>Límites de Resistencia Corregidos</summary>
+<summary>Límites de resistencia corregidos</summary>
 
 ```excel
 Sigma_WK = (Sigma_W * Kd * KF) / Beta
 Tau_WK   = (Tau_W * Kd * KF) / Beta
 ```
 
-Determina la resistencia real a la fatiga a nivel de componente.
+Determina la resistencia a la fatiga real a nivel de componente.
 
 </details>
 
 <details>
-<summary>Factor de Seguridad Combinado</summary>
+<summary>Factor de seguridad combinado</summary>
 
 ```excel
 S = (Sb * St) / SQRT(Sb^2 + St^2)
 ```
 
-Evalúa la aceptabilidad final de la fatiga combinada de flexión + torsión.
+Evalúa la aceptabilidad final de la fatiga combinada flexión + torsión.
 
 </details>
 
 ---
 
-### Reglas de Validación de Datos Integradas
+### Reglas de validación de entradas integradas
 
-| Campo | Regla de validación | Comportamiento ante error |
+| Campo | Regla de validación | Comportamiento ante errores |
 | :--- | :--- | :--- |
-| Nombre del proyecto | Obligatorio | Evita la generación de informes incompletos |
-| ID del material | Debe existir en la biblioteca | Rechaza entradas de material no válidas |
+| Nombre del proyecto | Obligatorio | Evita la generación de un informe incompleto |
+| ID del material | Debe existir en la biblioteca | Rechaza una entrada de material no válida |
 | Diámetro ($d$) | `$> 0$` | Advertencia de validación |
-| Radio de entalle ($r$) | `$0 < r < d$` | Advertencia de validación |
-| Momento flector ($M_b$) | `$\ge 0$` | Rechaza entradas negativas |
-| Par de torsión ($T$) | `$\ge 0$` | Rechaza entradas negativas |
+| Radio de transición ($r$) | `$0 < r < d$` | Advertencia de validación |
+| Momento de flexión ($M_b$) | `$\ge 0$` | Rechaza la entrada negativa |
+| Par de torsión ($T$) | `$\ge 0$` | Rechaza la entrada negativa |
 | Factor de servicio ($K_A$) | `$1.00 - 3.00$` | Evita entradas fuera de rango |
 | Factor de seguridad mínimo | `$1.20 - 5.00$` | Evita entradas fuera de rango |
-| Datos de referencia | Controlados por el administrador | Ocultos y protegidos |
-| Motor de cálculo | Solo lectura | Evita sobrescribir fórmulas accidentalmente |
+| Datos de referencia | Controlado por el administrador | Oculto y protegido |
+| Motor de cálculo | Solo lectura | Evita sobrescribir fórmulas por accidente |
 
 </details>
 
@@ -374,6 +378,6 @@ Evalúa la aceptabilidad final de la fatiga combinada de flexión + torsión.
 
 ## Licencia
 
-Este proyecto se distribuye bajo la **Apache License 2.0**.
+Este proyecto está licenciado bajo la **Apache License 2.0**.
 
-Eres libre de usar, modificar y distribuir esta obra de acuerdo con los términos de la Apache License 2.0.
+Puede usar, modificar y distribuir libremente este trabajo de acuerdo con los términos de la Apache License 2.0.
